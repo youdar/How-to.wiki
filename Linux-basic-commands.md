@@ -16,7 +16,6 @@
 * pkill -u username - Kill all processes of a user
 * ls -1 | wc -l      List the number of files in a folder
 
-Search for a string in many tgz files
+###Search for a string in many tgz files
 * find . -name "*.tgz" | xargs zgrep -a ncs_from
-
-(Without the xargs zgrep will only look at the names of the files passed, not in them)
+Without the xargs zgrep will only look at the names of the files passed, not in them
