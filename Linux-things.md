@@ -22,4 +22,34 @@ Search for a string in many tgz files
 Without the xargs zgrep will only look at the names of the files passed, not in them
 
 # Working from Windows
+## Adding linux like command
+Create and add aliases in MicrosoftPowerShell_profile.ps1
+For current user, this file is located in:`%UserProfile%\Documents\Windows­PowerShell\profile.ps1`
 
+Create a shortcut for power shell, and in the properties set target to
+`%SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy RemoteSigned`
+
+for example, MicrosoftPowerShell_profile.ps1 can contain
+`# Copied from http://msdn.microsoft.com/en-us/library/bb613488(VS.85).aspx
+# To display the path to the Windows PowerShell profile, type:
+# $profile
+# To determine whether a Windows PowerShell profile has been created on the system, type:
+# test-path $profile
+# To create a Windows PowerShell profile file, type:
+# new-item -path $profile -itemtype file -force
+# To open the profile in Notepad, type:
+# notepad $profile
+#
+# If you get a security error when opening powershel dCHANGE YOUR EXECUTION POLICY:
+# (http://technet.microsoft.com/library/hh847748.aspx)
+# Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+# to cancel
+# Set-ExecutionPolicy Undefined
+# To be more secure you can create a PowerShell short-cut and in the properties change
+# %SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy RemoteSigned
+New-Alias np "C:\Program Files (x86)\Notepad++\notepad++.exe"
+new-alias grep findstr
+new-alias gitpath "C:\Users\Youval\AppData\Local\GitHub\GitHub.appref-ms"
+function gitbash { gitpath --open-shell }
+function pro { np $profile }
+function which($cmd) { if ($cmd -ne $null){ get-command $cmd | select path } }`
