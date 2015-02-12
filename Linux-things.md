@@ -20,3 +20,6 @@ Search for a string in many tgz files
 * `find . -name "*.tgz" | xargs zgrep -a ncs_from`
 
 Without the xargs zgrep will only look at the names of the files passed, not in them
+
+# Working form Windows
+
