@@ -25,10 +25,10 @@ Without the xargs zgrep will only look at the names of the files passed, not in 
 ## Adding linux like command
 Create and add aliases in MicrosoftPowerShell_profile.ps1
 For current user, this file is located in:
-    %UserProfile%\Documents\Windows­PowerShell\profile.ps1
+`%UserProfile%\Documents\Windows­PowerShell\profile.ps1`
 
 Create a shortcut for power shell, and in the properties set target to
-    %SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy RemoteSigned
+`%SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy RemoteSigned`
 
 for example, `MicrosoftPowerShell_profile.ps1` can contain
 
