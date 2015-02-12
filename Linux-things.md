@@ -33,9 +33,9 @@ Create a shortcut for power shell, and in the properties set target to
 for example, `MicrosoftPowerShell_profile.ps1` can contain
 
 `# Copied from http://msdn.microsoft.com/en-us/library/bb613488(VS.85).aspx`
-` # To display the path to the Windows PowerShell profile, type:`
-`# $profile`
-`# To determine whether a Windows PowerShell profile has been created on the 
+`# To display the path to the Windows PowerShell profile, type:`
+`# $profile
+# To determine whether a Windows PowerShell profile has been created on the 
 system, type:`
 `# test-path $profile`
 `# To create a Windows PowerShell profile file, type:`
