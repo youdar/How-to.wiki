@@ -21,4 +21,4 @@
 Now when you update and commit from PyCharm, it will automatically use the 
 
 from the command line you can checkout using:
->>>svn co svn+ssh://xxx_svn/repository_name 
+`svn co svn+ssh://xxx_svn/repository_name `
