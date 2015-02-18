@@ -3,7 +3,7 @@
 ## Setup to work with svn and private ssh key
 
 * Use **puttygen** to generate SSH-2 RSA private and public keys (do not use pass-phrase)
- *The private key should be somewhere in your windows machine (you can create a ssh folder to store the private keys)
+.*The private key should be somewhere in your windows machine (you can create a ssh folder to store the private keys)
  *The public key in "svn server name"/<username>/.ssh/authorized_keys 
 *Make sure putty is in the environment variable path
 *Make sure **TortuousSVN** configuration is OK
