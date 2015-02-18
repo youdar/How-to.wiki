@@ -6,7 +6,7 @@
 
 
 
-.*The private key should be somewhere in your windows machine (you can create a ssh folder to store the private keys)
+--*The private key should be somewhere in your windows machine (you can create a ssh folder to store the private keys)
  *The public key in "svn server name"/<username>/.ssh/authorized_keys 
 *Make sure putty is in the environment variable path
 *Make sure **TortuousSVN** configuration is OK
