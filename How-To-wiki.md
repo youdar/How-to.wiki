@@ -9,3 +9,9 @@ To overcome this do:
 2. drag the shortcut you want to pin into the `Start Menu` folder
 
 That is it...
+
+## Setup program to start when windows starts
+(Win 8.1)
+
+1. open the file explorer and go to `%USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup'
+2. paste a shortcut of the program you want to run at start-up to that folder
