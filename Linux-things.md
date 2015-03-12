@@ -22,10 +22,10 @@ Search for a string in many tgz files
 Delete files with a particular extension 
 
 * First check that you are deleting the correct files:
-** `find . -name "*xyz" -type f`
+ * `find . -name "*xyz" -type f`
 
 * Then to delete 
-** `find . -name "*xyz" -type f -delete`
+ * `find . -name "*xyz" -type f -delete`
 
 Without the xargs zgrep will only look at the names of the files passed, not in them
 
