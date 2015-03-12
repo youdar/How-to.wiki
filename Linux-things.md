@@ -23,6 +23,7 @@ Delete files with a particular extension
 
 First check that you are deleting the correct files:
 * `find . -name "*xyz" -type f`
+
 Then to delete 
 * `find . -name "*xyz" -type f -delete`
 
