@@ -20,5 +20,10 @@ That is it...
 
 1. create a file  %userprofile%\aliases.cmd
 2. in that file you can add aliases as follow:
+
 `@echo off
 doskey python3 = c:\python34\python.exe $* ` 
+3. click the [Windows] button
+4. type "cmd", right-click on "command-prompt" and select [open file location]
+5. right-click on the "command prompt" shortcut and select [properties]
+6. change the target to `%windir%\system32\cmd.exe /k "%userprofile%\aliases.cmd"`
