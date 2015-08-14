@@ -15,3 +15,10 @@ That is it...
 
 1. open the file explorer and go to `%USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
 2. paste a shortcut of the program you want to run at start-up to that folder
+
+## Create aliases in windows
+
+1. create a file  %userprofile%\aliases.cmd
+2. in that file you can add aliases as follow:
+`@echo off
+doskey python3 = c:\python34\python.exe $* ` 
