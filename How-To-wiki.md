@@ -22,7 +22,6 @@ That is it...
 2. in that file you can add aliases as follow:
 
 `@echo off
-
 doskey python3 = c:\python34\python.exe $* ` 
 
 3. click the [Windows] button
