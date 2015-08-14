@@ -24,8 +24,7 @@ That is it...
 ```
 @echo off
 doskey python3 = c:\python34\python.exe $* 
-
-'''
+```
 
 3. click the [Windows] button
 4. type "cmd", right-click on "command-prompt" and select [open file location]
