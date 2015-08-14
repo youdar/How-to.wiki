@@ -22,7 +22,9 @@ That is it...
 2. in that file you can add aliases as follow:
 
 `@echo off
+
 doskey python3 = c:\python34\python.exe $* ` 
+
 3. click the [Windows] button
 4. type "cmd", right-click on "command-prompt" and select [open file location]
 5. right-click on the "command prompt" shortcut and select [properties]
