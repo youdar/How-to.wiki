@@ -29,5 +29,5 @@ One also need to set the ***Tools -> Deployment -> Configuration*** with the Had
 
 ```
 Note 
-To deploy the python program you should use `spark-submit`
+To deploy the python program you should use ***spark-submit***
 ```
