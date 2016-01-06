@@ -19,5 +19,10 @@
 * Save the session as 'xxx_svn', it will be used when checking out files from xxx svn servers
 
 Now when you update and commit from PyCharm, it will automatically use the   
-from the command line you can checkout using:
+from the command line you can checkout using:  
 `svn co svn+ssh://xxx_svn/repository_name `
+
+## Developing on Cloudera Hadoop using pyspark
+When developing on a Cloudera Hadoop Cluster one need to setup the Project environment (remote environment) with the 
+Hadoop python and add the to it the PySpark.
+One also need to set the ***Tools -> Deployment -> Configuration*** with the Hadoop Cluster information
