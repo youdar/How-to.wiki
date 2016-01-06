@@ -18,8 +18,6 @@
     * Use **Pageant** to save passphrase for automatic login
 * Save the session as 'xxx_svn', it will be used when checking out files from xxx svn servers
 
-Now when you update and commit from PyCharm, it will automatically use the 
-
+Now when you update and commit from PyCharm, it will automatically use the   
 from the command line you can checkout using:
-
 `svn co svn+ssh://xxx_svn/repository_name `
