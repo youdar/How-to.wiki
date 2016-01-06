@@ -25,4 +25,6 @@ from the command line you can checkout using:
 ## Developing on Cloudera Hadoop using pyspark
 When developing on a Cloudera Hadoop Cluster one need to setup the Project environment (remote environment) with the 
 Hadoop python and add the to it the PySpark.
-One also need to set the ***Tools -> Deployment -> Configuration*** with the Hadoop Cluster information
+One also need to set the ***Tools -> Deployment -> Configuration*** with the Hadoop Cluster information (This will allow copying the code to the Hadoop)
+
+### Note that to deploy the python program you should use `spark-submit`
