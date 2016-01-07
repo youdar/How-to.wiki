@@ -1,10 +1,12 @@
 ## Issues and solutions:
 ### Error when trying to use pyspark on hdfs files
 
-Error produced by:   
+Error produced by:
+```   
 >>> fn_txt = 'hdfs://nameservice1/user/some_text_file.txt'   
 >>> l = sc.textFile(fn_txt)  
 >>> l.count()
+```
 
 **Problem:**
 - the Hadoop cluster node we worked on is not a Spark gateway.
