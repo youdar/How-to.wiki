@@ -7,3 +7,5 @@ Welcome to the How-to wiki!
 [OneDrive](https://github.com/youdar/How-to/wiki/OneDrive)
 
 [PyCharm](https://github.com/youdar/How-to/wiki/Pycharm)
+
+[Cloudera Hadoop](https://github.com/youdar/How-to/wiki/Cloudera-Hadoop)
