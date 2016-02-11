@@ -9,3 +9,5 @@ Welcome to the How-to wiki!
 [PyCharm](https://github.com/youdar/How-to/wiki/Pycharm)
 
 [Cloudera Hadoop](https://github.com/youdar/How-to/wiki/Cloudera-Hadoop)
+
+[databases](https://github.com/youdar/How-to/wiki/Databases)
