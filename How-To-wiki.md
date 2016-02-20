@@ -37,3 +37,11 @@ New-Alias python3 c:\python34\python.exe
 4. type "cmd", right-click on "command-prompt" and select [open file location]
 5. right-click on the "command prompt" shortcut and select [properties]
 6. change the target to `%windir%\system32\cmd.exe /k "%userprofile%\aliases.cmd"`
+
+## Simple way to create a temp file name in Python
+```
+from uuid import uuid4
+
+tmp_path = '/home/some_path/temp_file_name_'
+temp_file_name = tmp_path + str(uuid4())
+```
