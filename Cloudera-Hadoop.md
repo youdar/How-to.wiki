@@ -19,3 +19,22 @@ Administrator need to [make the Hadoop node we are working on both Yarm and Spar
 You can go to Spark service from Cloudera Manager
 Then: Spark-> Instances-> Click on Add Role Instances >Select the node you want to be a gateway> Continue->Done.
 Once a gateway is Installed for spark service. Go to Spark->Actions->Deploy Client Config.
+
+**Using PySpark in IDE**
+Even if you set up SPARK_HOME environmental variable on the cluster node you're working on, when you try to run PySpark code it might try to run on a cluster node that does not have this variable. To avoid this issue, add the following code to your function:
+
+```
+os.environ['SPARK_HOME'] = '/opt/cloudera/parcels/CDH-5.3.2-1.cdh5.3.2.p0.10/lib/spark'
+```
+
+When using modules in your code, to make sure those module are available when you use PySpark follow the example below:
+
+````
+try:
+    # regular import statment
+    from source.general_functions.date_time.back_datetime import get_back_date_time
+except ImportError:
+    # the local file system location of the function, on the cluster node.
+    sys.path.append('/home/youval.dar/youval/dev-hadoop-pyspark/source/general_functions/date_time')
+    from back_datetime import get_back_date_time
+```
