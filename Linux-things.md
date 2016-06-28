@@ -27,6 +27,14 @@ Delete files with a particular extension
 * Then to delete 
  * `find . -name "*xyz" -type f -delete`
 
+* Other useful commands
+ * tcpdump
+ * netstat
+ * traceroute
+ * strace
+ * lsof -P
+ * ps -ef
+
 Without the xargs zgrep will only look at the names of the files passed, not in them
 
 # Working from Windows
