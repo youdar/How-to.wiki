@@ -34,6 +34,7 @@ Delete files with a particular extension
  * strace
  * lsof -P
  * ps -ef
+ * df -h
 
 Without the xargs zgrep will only look at the names of the files passed, not in them
 
