@@ -34,7 +34,7 @@ Delete files with a particular extension
  * strace
  * lsof -P
  * ps -ef
- * df -h
+ * `df -h` “disk filesystem“, gives full summary of available and used disk space usage. option `-h` will shows the file system disk 
 
 Without the xargs zgrep will only look at the names of the files passed, not in them
 
