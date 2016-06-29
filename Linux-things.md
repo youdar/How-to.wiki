@@ -32,9 +32,9 @@ Delete files with a particular extension
  * netstat
  * traceroute
  * strace
- * lsof -P
- * ps -ef
- * `df -h` “disk filesystem“, gives full summary of available and used disk space usage. option `-h` will shows the file system disk 
+ * how do you list the network open ports on your Linux server and the process that owns them? The answer is simple. Use the following. `lsof -P`, `sudo lsof -i`, `sudo netstat -lptu`, 'sudo netstat -tulpn`
+ * `ps -ef` report process status.
+ * `df -h` "disk filesystem", gives full summary of available and used disk space usage. option `-h` will shows the file system disk 
 
 Without the xargs zgrep will only look at the names of the files passed, not in them
 
