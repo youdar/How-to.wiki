@@ -30,6 +30,8 @@ Delete files with a particular extension
 * Other useful commands
  * tcpdump
  * netstat
+   Example: to check connection from a particular port
+   netstat -an | grep 5433
  * traceroute
  * strace
  * To list the network open ports on your Linux server and the process that owns them use the following. `lsof -P`, `sudo lsof -i`, `sudo netstat -lptu`, 'sudo netstat -tulpn`
