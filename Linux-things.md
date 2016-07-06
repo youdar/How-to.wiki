@@ -29,7 +29,7 @@ Delete files with a particular extension
 
 * Other useful commands
  * tcpdump
- * netstat
+ * netstat   
    Example: to check connection from a particular port
    netstat -an | grep 5433
  * traceroute
