@@ -28,7 +28,9 @@ Delete files with a particular extension
  * `find . -name "*xyz" -type f -delete`
 
 * Other useful commands
- * tcpdump
+ * tcpdump   
+   Example: to check connection to a machine, login as root and do   
+   tcpdump -XvSSn -i bond0.65 host 10.13.38.145    
  * netstat   
    Example: to check connection from a particular port
    netstat -an | grep 5433
