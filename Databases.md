@@ -11,7 +11,7 @@
   dbadmin=> select user_name,count(*) as cnt from  V_MONITOR.SESSIONS group by user_name order by cnt desc;   
 
 * Look at queries that created errors   
->   select request_type, request   
+>   select *      
 >   from dc_requests_issued   
 >   where   
 >     request ilike 'insert%'   
