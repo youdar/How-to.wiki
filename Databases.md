@@ -19,7 +19,7 @@
 >   order by time desc;   
 
 
->   select event_timestamp, error_level, message from error_messages where message ilike '%qos.enriched_acme_cdrs%' ;   
+ >   select event_timestamp, error_level, message from error_messages where message ilike '%qos.enriched_acme_cdrs%' ;   
 
 
 ### Oracle
