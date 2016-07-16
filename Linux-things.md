@@ -28,14 +28,14 @@ Delete files with a particular extension
  * `find . -name "*xyz" -type f -delete`
 
 * Other useful commands
- * tcpdump   
+ * `tcpdump`   
    Example: to check connection to a machine, login as root and do   
    tcpdump -XvSSn -i bond0.65 host 10.13.38.145    
- * netstat   
+ * `netstat`   
    Example: to check connection from a particular port
    netstat -an | grep 5433
- * traceroute
- * strace
+ * `traceroute`
+ * `strace`
  * To list the network open ports on your Linux server and the process that owns them use the following. `lsof -P`, `sudo lsof -i`, `sudo netstat -lptu`, 'sudo netstat -tulpn`
  * `ps -ef` report process status.
  * `df -h` "disk filesystem", gives full summary of available and used disk space usage. option `-h` will shows the file system disk   
