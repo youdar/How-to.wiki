@@ -38,3 +38,14 @@ except ImportError:
     sys.path.append('/home/youval.dar/youval/dev-hadoop-pyspark/source/general_functions/date_time')
     from back_datetime import get_back_date_time
 ```
+
+## Impyla
+
+http://blog.cloudera.com/blog/2014/04/a-new-python-client-for-impala/
+
+Example:   
+> from impala.dbapi import connect    
+> impyla_conn = connect(host='sjc01-c01-hdc25.c01.ringcentral.com',auth_mechanism='GSSAPI')   
+> impyla_curr = impyla_conn.cursor()   
+> print impyla_curr.execute('show tables')   
+> impyla_curr.close()  
