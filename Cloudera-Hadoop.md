@@ -49,5 +49,5 @@ Example:
 > impyla_curr = impyla_conn.cursor()   
 > impyla_curr.execute('show databases')   
 > for x in impyla_curr.fetchall():   
->    print x   
+>     print x   
 > impyla_curr.close()    
