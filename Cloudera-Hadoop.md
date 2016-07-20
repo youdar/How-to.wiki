@@ -45,7 +45,7 @@ http://blog.cloudera.com/blog/2014/04/a-new-python-client-for-impala/
 
 Example:   
 > from impala.dbapi import connect   
-> impyla_conn = connect(host='<host>.ringcentral.com', auth_mechanism='GSSAPI')   
+> impyla_conn = connect(host='\<host\>.ringcentral.com', auth_mechanism='GSSAPI')   
 > impyla_curr = impyla_conn.cursor()   
 > impyla_curr.execute('show databases')   
 > for x in impyla_curr.fetchall():   
