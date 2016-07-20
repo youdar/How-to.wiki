@@ -44,8 +44,10 @@ except ImportError:
 http://blog.cloudera.com/blog/2014/04/a-new-python-client-for-impala/
 
 Example:   
-> from impala.dbapi import connect    
-> impyla_conn = connect(host='sjc01-c01-hdc25.c01.ringcentral.com',auth_mechanism='GSSAPI')   
+> from impala.dbapi import connect   
+> impyla_conn = connect(host='<host>.ringcentral.com', auth_mechanism='GSSAPI')   
 > impyla_curr = impyla_conn.cursor()   
-> print impyla_curr.execute('show tables')   
-> impyla_curr.close()  
+> impyla_curr.execute('show databases')   
+> for x in impyla_curr.fetchall():   
+>     print x   
+> impyla_curr.close()    
