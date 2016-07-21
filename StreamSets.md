@@ -6,8 +6,8 @@ Than in the "Cluster-wide Advanced Configuration Snippet (Safety Valve) for core
 
 add:
 
-> <property>
-> <name>hadoop.proxyuser.sdc.hosts</name>   
+> <property\>   
+> <name\>hadoop.proxyuser.sdc.hosts</name\>   
 > <value>*</value>   
 > </property>    
 > <property>   
