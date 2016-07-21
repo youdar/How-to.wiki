@@ -11,3 +11,5 @@ Welcome to the How-to wiki!
 [Cloudera Hadoop](https://github.com/youdar/How-to/wiki/Cloudera-Hadoop)
 
 [databases](https://github.com/youdar/How-to/wiki/Databases)
+
+[Streamsets](https://github.com/youdar/How-to/wiki/streamsets)
