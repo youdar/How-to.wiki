@@ -87,6 +87,6 @@ https://docs.continuum.io/anaconda/install#linux-install
 Links to the files   
 https://docs.continuum.io/anaconda/hashes/lin-2-64.html     
 
-> $ curl -o Anaconda2-4.1.1-Linux-x86_64.sh https://repo.continuum.io/archive/Anaconda2-4.1.1-Linux-x86_64.sh
+> $ curl -o Anaconda2-4.1.1-Linux-x86_64.sh https://repo.continuum.io/archive/Anaconda2-4.1.1-Linux-x86_64.sh   
 > $ md5sum Anaconda2-4.1.1-Linux-x86_64.sh   
 > $ bash Anaconda2-4.1.1-Linux-x86_64.sh    
