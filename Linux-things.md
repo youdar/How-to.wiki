@@ -90,3 +90,32 @@ https://docs.continuum.io/anaconda/hashes/lin-2-64.html
 > $ curl -o Anaconda2-4.1.1-Linux-x86_64.sh https://repo.continuum.io/archive/Anaconda2-4.1.1-Linux-x86_64.sh   
 > $ md5sum Anaconda2-4.1.1-Linux-x86_64.sh   
 > $ bash Anaconda2-4.1.1-Linux-x86_64.sh    
+
+### Apache web server
+
+Based on https://www.linode.com/docs/websites/apache/apache-web-server-on-centos-6   
+
+and https://support.rackspace.com/how-to/centos-6-apache-and-php-install/   
+
+#### installation
+
+> $ hostname   
+> $ hostname -f   
+> $ sudo yum update   
+> $ sudo yum install httpd mod_ssl  httpd mod_ssl   
+
+#### Python support   
+> $ sudo yum install mod_wsgi   
+
+#### Start Apache   
+> $ sudo service httpd start   
+    sudo chkconfig httpd on
+
+#### Reload Apache:   
+> $ sudo /usr/sbin/apachectl restart   
+
+Apache config location: `/etc/httpd/conf/httpd.conf`   
+
+> $ sudo nano /etc/httpd/conf/httpd.conf   
+
+Virtual hostslocation: `/etc/httpd/conf.d/vhost.conf`   
