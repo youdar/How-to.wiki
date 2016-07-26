@@ -109,7 +109,7 @@ and https://support.rackspace.com/how-to/centos-6-apache-and-php-install/
 
 #### Start Apache   
 > $ sudo service httpd start   
-    sudo chkconfig httpd on
+> $ sudo chkconfig httpd on
 
 #### Reload Apache:   
 > $ sudo /usr/sbin/apachectl restart   
