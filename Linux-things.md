@@ -83,6 +83,7 @@ for example, `MicrosoftPowerShell_profile.ps1` can contain
 ### Python Anaconda
 Instructions
 https://docs.continuum.io/anaconda/install#linux-install   
+
 Links to the files   
 https://docs.continuum.io/anaconda/hashes/lin-2-64.html     
 
