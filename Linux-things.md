@@ -119,3 +119,6 @@ Apache config location: `/etc/httpd/conf/httpd.conf`
 > $ sudo nano /etc/httpd/conf/httpd.conf   
 
 Virtual hostslocation: `/etc/httpd/conf.d/vhost.conf`   
+
+nano adds a break-line at the end of the file, to avoid this use:
+> $ nano -L file_name
