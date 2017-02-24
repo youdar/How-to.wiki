@@ -29,5 +29,6 @@ z.z.z.z     <host3> <host3>.domain_name.com
 ```   
 
 ### Data Collector Environment Configuration
-In Cloudera CDH type deployment : `$SDC_DIST = /opt/cloudera/parcels/STREAMSETS_DATACOLLECTOR/`    
+In Cloudera CDH type deployment :   
+`$SDC_DIST = /opt/cloudera/parcels/STREAMSETS_DATACOLLECTOR/`    
 
