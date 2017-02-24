@@ -26,4 +26,8 @@ Add to /etc/hosts
 x.x.x.x     <host1>.domain_name.com     <host1>
 y.y.y.y     <host2> <host2>.domain_name.com
 z.z.z.z     <host3> <host3>.domain_name.com
-```
+```   
+
+### Data Collector Environment Configuration
+In Cloudera CDH type deployment the $SDC_DIST = `/opt/cloudera/parcels/STREAMSETS_DATACOLLECTOR/`    
+
