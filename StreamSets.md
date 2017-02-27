@@ -32,3 +32,15 @@ z.z.z.z     <host3> <host3>.domain_name.com
 In Cloudera CDH type deployment :   
 `$SDC_DIST = /opt/cloudera/parcels/STREAMSETS_DATACOLLECTOR/`    
 
+### Clearing pipeline Cache
+In some situations SDC pipelines might not function well due to cache issues related to Kafka.    
+To clear the cache follow the steps:    
+- Stop the pipeline    
+- Delete StreamSets spark cache dir for specific consumer group of specific Kafka topic.    
+  This directory is located in HDFS:    
+  `/user/sdc/.streamsets-spark-streaming/<StreamSets internal id>/<Kafka topic>/<consumer group>/<pipeline name>`    
+  where `<StreamSets internal id>` is the same for all pipelines.    
+
+
+
+
