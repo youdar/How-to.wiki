@@ -32,5 +32,7 @@ where lower(object_name) like '%table_name%';
 
 Finding info on a field   
 ```
-select owner, table_name, column_name from all_tab_columns where column_name like '%field_name%';
+select owner, table_name, column_name   
+from all_tab_columns   
+where column_name like '%field_name%';
 ```   
