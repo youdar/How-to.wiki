@@ -40,7 +40,8 @@ Delete files with a particular extension
  * `ps -ef` report process status.
  * `df -h` "disk filesystem", gives full summary of available and used disk space usage. option `-h` will shows the file system disk   
 * `sudo su -` : work as a root (to get out type `exit`) , `su -`
-* `klist` : list kerberos keytab users
+* `klist` : list kerberos keytab users   
+* `split -l number_of_lines_in_each_segment file_to_spllit segments_prefix_`  Splitting file   
 
 Without the xargs zgrep will only look at the names of the files passed, not in them
 
