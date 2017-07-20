@@ -21,6 +21,8 @@
 
  >   select event_timestamp, error_level, message from error_messages where message ilike '%qos.enriched_acme_cdrs%' ;   
 
+* Calculate the time a chat bot, that can make any number of parallel chats, is ideal   
+
 
 ### Oracle
 Finding information on a table
