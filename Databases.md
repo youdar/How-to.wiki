@@ -23,9 +23,18 @@
 
 * Calculate the time a chat bot, that can make any number of parallel chats, is idle       
   Give data for every chat: `chat_start_ts` and `chat_end_ts`    
+>   
+>   
+>   
+>   
 
 * Calculate the number of concurrent chats per minutes of a chat bot, that can make any number of parallel chats        
   Give data for every chat: `chat_start_ts` and `chat_end_ts`    
+>   
+>   
+>   
+>   
+
 
 ### Oracle
 Finding information on a table
