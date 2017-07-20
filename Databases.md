@@ -49,6 +49,10 @@ GREATEST(
 
 to figure out the time the agent was engage 
 
+Another approach to consider is to do cumulative counting of on going chats,    
+n_of_chat += 1 when ever any chat starts    
+n_of_chat -= 1 when ever any chat ends
+
 ```   
 
 
