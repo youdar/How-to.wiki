@@ -33,6 +33,25 @@
 
 ```     
 
+Notes:    
+```
+Consider use commands like
+GREATEST(
+      max (engage_start_time) OVER (PARTITION BY agent_name ORDER BY start_time ROWS BETWEEN UNBOUNDED PRECEDING AND 0 FOLLOWING),
+      engage_start_time
+  ) AS engage_start_time
+
+and 
+
+GREATEST(
+      FIRST_VALUE (end_time) OVER (PARTITION BY a.full_name ORDER BY start_time ROWS BETWEEN 1 PRECEDING AND 0 FOLLOWING),
+      start_time ) AS engage_start_time   
+
+to figure out the time the agent was engage 
+
+```   
+
+
 
 ### Oracle
 Finding information on a table
