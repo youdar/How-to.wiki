@@ -54,4 +54,6 @@ export PYTHONPATH
 ```
 
 ***The node that we are using must be both YARN and Spark gateway***   
-**Note:** To deploy the python program you should use ***spark-submit***
+**Note:** To deploy the python program you should use ***spark-submit***   
+
+## Set up Pycharm to work with Anaconda Python on Cloudera Hadoop   
