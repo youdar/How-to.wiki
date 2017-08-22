@@ -57,3 +57,6 @@ export PYTHONPATH
 **Note:** To deploy the python program you should use ***spark-submit***   
 
 ## Set up Pycharm to work with Anaconda Python on Cloudera Hadoop   
+Verify that Anaconda is installed on you Cloudera Hadoop   
+Check that `/opt/cloudera/parcels/Anaconda` exists   
+
