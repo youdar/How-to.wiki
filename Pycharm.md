@@ -38,7 +38,7 @@ Then in PyCharm go to *Settings* -> *Project interpreter* -> Press setting cogwh
 ```
 /opt/cloudera/parcels/CDH/lib/spark
 /opt/cloudera/parcels/CDH/lib/spark/python
-/opt/cloudera/parcels/CDH/lib/spark/python/lib/py4j-0.8.2.1-src.zip
+/opt/cloudera/parcels/CDH/lib/spark/python/lib/py4j-0.9-src.zip
 ``` 
 
 ## Set up python and Spark environmental parameters on Hadoop
@@ -49,7 +49,7 @@ export PYSPARK_PYTHON="/usr/bin/python"
 export SPARK_HOME="/opt/cloudera/parcels/CDH/lib/spark"
 PYTHONPATH="/usr/bin/python"
 PYTHONPATH="${PYTHONPATH}:$SPARK_HOME/python"
-PYTHONPATH="${PYTHONPATH}:$SPARK_HOME/python/lib/py4j-0.8.2.1-src.zip"
+PYTHONPATH="${PYTHONPATH}:$SPARK_HOME/python/lib/py4j-0.9-src.zip"
 export PYTHONPATH
 ```
 
