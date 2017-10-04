@@ -60,8 +60,9 @@ export PYTHONPATH
 Verify that Anaconda is installed on you Cloudera Hadoop   
 Check that `/opt/cloudera/parcels/Anaconda` exists   
 Add the following to the Hadoop `.bash_profile` or `.bash_login` or `.profile` file   
-instead of the `PYTHONPATH="/usr/bin/python"` above   
+instead of the `PYTHONPATH` and `PYSPARK_PYTHON` above   
 ```   
+export PYSPARK_PYTHON="/opt/cloudera/parcels/Anaconda/lib/pyspark"
 export PYTHONPATH=/opt/cloudera/parcels/Anaconda/lib/python2.7/site-packages
 export PATH=/opt/cloudera/parcels/Anaconda/bin:$PATH
 ```   
