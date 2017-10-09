@@ -43,7 +43,10 @@ Delete files with a particular extension
 * `klist` : list kerberos keytab users   
 * `split -l number_of_lines_in_each_segment file_to_spllit segments_prefix_`  Splitting file   
 
-Without the xargs zgrep will only look at the names of the files passed, not in them
+Without the xargs zgrep will only look at the names of the files passed, not in them   
+
+### Find what processes are swapping, to identify issues with swap memory
+`for file in /proc/*/status ; do awk '/VmSwap|Name/{printf $2 " " $3}END{ print ""}' $file; done | sort -k 2 -n -r `   
 
 # Working from Windows
 ## Adding linux like command
