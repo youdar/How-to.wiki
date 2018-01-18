@@ -15,7 +15,8 @@
 * `kill -[signal] %[number]` - Send the signal [signal] to job number [number]
 * `pkill -u username` - Kill all processes of a user
 * `ls -1 | wc -l`      List the number of files in a folder    
-* ``   lines of python and SQL code
+* ``   lines of python and SQL code   
+* `sed '123!d' file_name` Show row number 123 in file_name
 
 Search for a string in many tgz files
 * `find . -name "*.tgz" | xargs zgrep -a ncs_from`
