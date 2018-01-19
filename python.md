@@ -43,5 +43,5 @@ $PYTHON27/pip install --upgrade setuptools pip
 $PYTHON27/pip install --upgrade virtualenv wheel
 $PYTHON27/pip install --upgrade pysam matplotlib pandas cython scipy
 $PYTHON27/pip install --upgrade jupyter scikit­-learn datarobot seaborn numpy
-$PYTHON27/pip install --upgrade vertica_python impala bs4 avro
+$PYTHON27/pip install --upgrade vertica_python impala impyla bs4 avro
 ```   
