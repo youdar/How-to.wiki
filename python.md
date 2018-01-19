@@ -1,4 +1,9 @@
 # Python things
+
+When working in environment that you have no root permissions
+but still need python that is newer than the 2.6.6 that is installed in many corporate machines
+the following method might help
+
 ## Installing python in a folder 
 Based on   
 https://gist.github.com/ckandoth/f25c7469f23e63e34bee346fcb10ec29   
