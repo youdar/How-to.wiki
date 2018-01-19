@@ -12,4 +12,6 @@ Welcome to the How-to wiki!
 
 [databases](https://github.com/youdar/How-to/wiki/Databases)
 
-[Streamsets](https://github.com/youdar/How-to/wiki/streamsets)
+[Streamsets](https://github.com/youdar/How-to/wiki/streamsets)   
+
+[Python](https://github.com/youdar/How-to/wiki/python)
