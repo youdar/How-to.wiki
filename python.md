@@ -32,7 +32,7 @@ $ make && make altinstall
 ```   
 Add to `.bash_profile`   
 ```
-export PYTHON27="$PYTHON_BASE/Python-2.7.14/bin"
+export PYTHON27="$HOME/python/Python-2.7.14/bin"
 PATH=$PATH:$PYTHON27
 export PATH
 ```   
