@@ -26,14 +26,11 @@ $ cd Python-2.7.14
 $ ./configure --prefix=$PYTHON_BASE/Python-2.7.14 --enable-shared --enable-unicode=ucs4 LDFLAGS="-Wl,-rpath=-rpath=$PYTHON_PREFIX/lib"
 # If not:
 ./configure --prefix=$PYTHON_BASE/Python-2.7.14 
-$ make 
-
-# then
-$ make install
+$ make && make install
 # or
-$ make altinstall
+$ make && make altinstall
 ```   
-Add to .bash_profile   
+Add to `.bash_profile`   
 ```
 export PYTHON27="$PYTHON_BASE/Python-2.7.14/bin"
 PATH=$PATH:$PYTHON27
