@@ -1,3 +1,18 @@
+## Hue Workflow
+When trying to use the Hue Workflow editor SSH process,    
+there are issues if adding any parameters to the command executed via the SSH   
+To Overcome this   
+- Create a script on the local file system of the machine you want to SSH to, such as:   
+```   
+$ nano ls_l_script
+#!/bin/bash   
+ls -l > /home/user/tmp/hue_workflow/ssh_log_file
+```   
+- Then change permissions of the file, to make it executable   
+``` chmod u+x ls_l_script```   
+- Then in Hue -> Workflow -> Editors -> Workflow   
+```userd@host_address /home/user/tmp/hue_workflow/ls_l_script```   
+
 ## Issues and solutions:
 ### Error when trying to use pyspark on hdfs files
 
