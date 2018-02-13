@@ -9,9 +9,9 @@ $ nano ls_l_script
 ls -l > /home/user/tmp/hue_workflow/ssh_log_file
 ```   
 - Then change permissions of the file, to make it executable   
-``` chmod u+x ls_l_script```   
+``` $ chmod u+x ls_l_script```   
 - Then in Hue -> Workflow -> Editors -> Workflow   
-```userd@host_address /home/user/tmp/hue_workflow/ls_l_script```   
+```$ userd@host_address /home/user/tmp/hue_workflow/ls_l_script```   
 
 ## Issues and solutions:
 ### Error when trying to use pyspark on hdfs files
