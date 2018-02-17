@@ -51,3 +51,27 @@ $PYTHON27/pip install --upgrade jupyter scikit­-learn datarobot seaborn numpy
 # Note that impyla will not work with the latest thrift package 
 $PYTHON27/pip install --upgrade vertica_python thrift==0.9.3 impyla bs4 avro
 ```   
+## Using Pandas to look at Hadoop data
+```
+#!/usr/bin/env python
+from impala.dbapi import connect
+import pandas as pd
+import pandas_profiling as ppd
+import seaborn as sns
+import numpy as np
+import matplotlib.pyplot as plt
+
+SQL_CMD = 'select * from db_name.table_name limit 10'
+
+impyla_conn = connect(host='impalad.host.com',auth_mechanism='GSSAPI')
+impyla_curr = impyla_conn.cursor()
+df = pd.read_sql_query(SQL_CMD, impyla_conn)
+
+# Adjust DataFrame params
+pd.options.display.max_columns = 300
+
+impyla_curr.close()
+impyla_conn.close()
+
+print('Done')
+```   
