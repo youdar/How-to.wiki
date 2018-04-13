@@ -50,6 +50,8 @@ $PYTHON27/pip install --upgrade pysam matplotlib pandas cython scipy
 $PYTHON27/pip install --upgrade jupyter scikit­-learn datarobot seaborn numpy
 # Note that impyla will not work with the latest thrift package 
 $PYTHON27/pip install --upgrade vertica_python thrift==0.9.3 impyla bs4 avro
+# If you are having issues with bs4 run
+$PYTHON27/pip install --upgrade --force-reinstall bs4
 ```   
 ## Using Pandas to look at Hadoop data
 ```
