@@ -1,9 +1,12 @@
-### Useful query to fine a field in a data base
+### Useful query to fine a field in Oracle a data base
 
 
 > select COLUMN_NAME, TABLE_NAME, OWNER   
 > from ALL_TAB_COLUMNS   
 > where  lower(COLUMN_NAME) like '%provid%name%';   
+
+### Oracle Table size   
+> select num_rows from all_tables where lower(table_name) = 'table name';   
 
 
 ### Vertica
