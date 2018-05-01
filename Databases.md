@@ -77,11 +77,14 @@ where lower(object_name) like '%table_name%';
 ```   
 
 Finding info on a field   
-```
-```
-select num_rows from all_tables where lower(table_name) = 'table name';   
 ```   
 select owner, table_name, column_name   
 from all_tab_columns   
 where column_name like '%field_name%';
 ```   
+
+Finding table size   
+```
+select num_rows from all_tables where lower(table_name) = 'table name';  
+```   
+ 
