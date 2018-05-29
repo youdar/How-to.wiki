@@ -80,7 +80,7 @@ Finding info on a field
 ```   
 select owner, table_name, column_name   
 from all_tab_columns   
-where column_name like '%field_name%';
+where lower(column_name) like '%field_name%';
 ```   
 
 Finding table size   
