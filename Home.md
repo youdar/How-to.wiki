@@ -15,3 +15,5 @@ Welcome to the How-to wiki!
 [Streamsets](https://github.com/youdar/How-to/wiki/streamsets)   
 
 [Python](https://github.com/youdar/How-to/wiki/python)
+
+[Pandas](https://github.com/youdar/How-to/wiki/Pandas)
