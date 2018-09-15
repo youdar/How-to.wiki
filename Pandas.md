@@ -6,4 +6,5 @@ This will cause a problem if you try to load the data into some database where p
 are set as type _int_   
 Further more, the data may contain NaN or None values, that you want to keep.   
 To overcome this something like:
-`df.fillna('').astype(np.str).applymap(lambda x: x[:-2] if x.endswith('.0') else x)`
+`df.fillna('').astype(np.str).applymap(lambda x: x[:-2] if x.endswith('.0') else x)`   
+Not very elegant, but works...
