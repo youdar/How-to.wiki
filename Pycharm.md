@@ -71,3 +71,6 @@ export PYTHONPATH=/opt/cloudera/parcels/Anaconda/lib/python2.7/site-packages
 export PATH=/opt/cloudera/parcels/Anaconda/bin:$PATH
 ```   
 
+## Change the docstring style 
+Settings -> Tools -> Python integrated tools   
+change the `Docstring format` to Google .  
