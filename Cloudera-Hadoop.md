@@ -66,3 +66,7 @@ Example:
 > for x in impyla_curr.fetchall():   
 >     print x   
 > impyla_curr.close()    
+
+## General notes 
+Hive JDBC driver : `org.apache.hive.jdbc.HiveDriver` .  
+
