@@ -68,5 +68,5 @@ Example:
 > impyla_curr.close()    
 
 ## General notes 
-Hive JDBC driver : `org.apache.hive.jdbc.HiveDriver` .  
+Hive JDBC driver : `org.apache.hive.jdbc.HiveDriver`   
 
