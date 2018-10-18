@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns 
 
 # Collect the data
-df = pd.read_csv(file_name)
+df = pd.read_csv(file_name, low_memory=False)
 
 # Making all columns numerical types
 cols = df.select_dtypes(include=['object']).columns.tolist()
