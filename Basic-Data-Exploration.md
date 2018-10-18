@@ -11,6 +11,8 @@ from sklearn.preprocessing import LabelEncoder
 import matplotlib.pyplot as plt 
 import seaborn as sns 
 
+pd.set_option('display.width', 1000)
+
 # Collect the data
 df = pd.read_csv(file_name, low_memory=False)
 
