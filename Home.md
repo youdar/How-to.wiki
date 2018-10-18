@@ -16,4 +16,6 @@ Welcome to the How-to wiki!
 
 [Python](https://github.com/youdar/How-to/wiki/python)
 
-[Pandas](https://github.com/youdar/How-to/wiki/Pandas)
+[Pandas](https://github.com/youdar/How-to/wiki/Pandas)    
+
+[Basic Data Exploration](https://github.com/youdar/How-to/wiki/Basic-Data-Exploration)    
