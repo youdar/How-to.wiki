@@ -19,8 +19,8 @@ cols = df.select_dtypes(include=['object']).columns.tolist()
 le = LabelEncoder()
 df[cols] = df[cols].apply(le.fit_transform, axis=0, result_type='broadcast').astype('int')
 
-# Correlation Heap map
-corr_matrix = df.corr(method='pearson')     # method : {'pearson', 'kendall', 'spearman'}
+# Correlation Heapmap, method : {'pearson', 'kendall', 'spearman'}
+corr_matrix = df.corr(method='pearson') 
 
 # hide top half of the heatmap
 mask = np.zeros_like(corr_matrix)
