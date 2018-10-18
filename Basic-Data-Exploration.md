@@ -10,4 +10,22 @@ import numpy as np
 from sklearn.preprocessing import LabelEncoder 
 import matplotlib.pyplot as plt 
 import seaborn as sns 
+
+# Collect the data
+df = pd.read_csv(file_name)
+
+# Making all columns numerical types
+cols = df.select_dtypes(include=['object']).columns.tolist()
+le = LabelEncoder()
+df[cols] = df[cols].apply(le.fit_transform, axis=0, result_type='broadcast').astype('int')
+
+# Correlation Heap map
+corr_matrix = df.corr(method='pearson')     # method : {'pearson', 'kendall', 'spearman'}
+
+# hide top half of the heatmap
+mask = np.zeros_like(corr_matrix)
+mask[np.triu_indices_from(mask)] = True
+with sns.axes_style("white"):
+    ax = sns.heatmap(corr_matrix, mask=mask, annot=True)
+    plt.show()
 ```
