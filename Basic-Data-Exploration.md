@@ -15,7 +15,7 @@ import seaborn as sns
 df = pd.read_csv(file_name, low_memory=False)
 
 # Making all columns numerical types
-cols = df.select_dtypes(include=['object']).columns.tolist()
+cols = df.select_dtypes(include=['object', 'bool']).columns.tolist()
 le = LabelEncoder()
 df[cols] = df[cols].apply(le.fit_transform, axis=0, result_type='broadcast').astype('int')
 
