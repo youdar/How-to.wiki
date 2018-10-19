@@ -1,4 +1,4 @@
-#### Plotting correlation matrix 
+## Plotting correlation matrix 
 When having a data with mix numeric and non-numeric fields  
 - Convert the non-numeric fields to numeric (not using One-Hot encoding method)  
 - Update the data set, without creating new columns     
