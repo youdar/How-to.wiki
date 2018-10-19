@@ -53,7 +53,7 @@ plt.show()
 # If not in jupyter notebook and want to wait
 input('Wait for input...')
 
-# look at fields of interest
+# look at fields of interest using a scatter-plot
 sns.set()
 # Which columns to plot
 cols_to_use = ['ABC','ACD','ABA','ABH']
