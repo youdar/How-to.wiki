@@ -49,7 +49,9 @@ mask = np.zeros_like(corr)
 mask[np.triu_indices_from(mask)] = True
 sns.set(rc={'figure.figsize': (22.5, 12)})
 sns.axes_style("white")
-ax = sns.heatmap(corr, mask=mask, annot=False, cmap='Blues')
+ax = sns.heatmap(corr, mask=mask, annot=False, cmap='Blues', xticklabels=True, yticklabels=True)
+# when looking at a large number of fields, consider using xticklabels=False, yticklabels=False
+# to get a sense of the data
 plt.show()
 
 # If not in jupyter notebook and want to wait
