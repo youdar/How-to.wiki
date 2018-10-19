@@ -10,6 +10,7 @@ import numpy as np
 from sklearn.preprocessing import LabelEncoder 
 import matplotlib.pyplot as plt 
 import seaborn as sns 
+from itertools import product
 
 pd.set_option('display.width', 1000)
 
@@ -23,13 +24,41 @@ df[cols] = df[cols].astype(np.str)
 le = LabelEncoder()
 df[cols] = df[cols].apply(le.fit_transform, axis=0, result_type='broadcast').astype('int')
 
+# map columns names to letters, to avoid having to long names, so that they will plot nicer
+col_names = df.columns.tolist()
+names_opts = [''.join(x) for x in product('ABCDEFGHIJ', repeat=3)]
+col_to_tmp = dict([x for x in zip(col_names, names_opts)])
+tmp_to_col = dict([x for x in zip(names_opts, col_names)])
+df = df.rename(columns=col_to_tmp)
+
 # Correlation Heapmap, method : {'pearson', 'kendall', 'spearman'}
 corr_matrix = df.corr(method='pearson') 
+# Try to reduce the correlation matrix by removing rows and columns that are not of interest
+corr_matrix = corr_matrix[corr_matrix > 0.9].dropna(how='all' ,axis=1)
+corr_matrix = corr_matrix[corr_matrix > 0.9].dropna(how='all', axis=0)
 
-# hide top half of the heatmap
-mask = np.zeros_like(corr_matrix)
+# to look at a section of the correlation matrix (if is to big)
+# and to make the high values stand out
+corr = corr_matrix.iloc[:50, :50].copy()
+corr = corr.applymap(lambda x: x if x >= 0.9 else 0)
+
+# Mask top half of the heatmap
+mask = np.zeros_like(corr)
 mask[np.triu_indices_from(mask)] = True
-with sns.axes_style("white"):
-    ax = sns.heatmap(corr_matrix, mask=mask, annot=True)
-    plt.show()
+sns.set(rc={'figure.figsize': (22.5, 12)})
+sns.axes_style("white")
+ax = sns.heatmap(corr, mask=mask, annot=False, cmap='Blues')
+plt.show()
+
+# If not in jupyter notebook and want to wait
+input('Wait for input...')
+
+# look at fields of interest
+sns.set()
+# Which columns to plot
+cols_to_use = ['ABC','ACD','ABA','ABH']
+ax2 = sns.pairplot(corr[cols_to_use], dropna=True)
+
+print(tmp_to_col['ABC'])
+print(tmp_to_col['ACD'])
 ```
