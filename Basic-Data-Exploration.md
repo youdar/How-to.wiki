@@ -57,7 +57,7 @@ input('Wait for input...')
 sns.set()
 # Which columns to plot
 cols_to_use = ['ABC','ACD','ABA','ABH']
-ax2 = sns.pairplot(corr[cols_to_use], dropna=True)
+ax2 = sns.pairplot(df[cols_to_use], dropna=True)
 
 print(tmp_to_col['ABC'])
 print(tmp_to_col['ACD'])
