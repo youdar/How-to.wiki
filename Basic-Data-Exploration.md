@@ -52,9 +52,10 @@ sns.axes_style("white")
 ax = sns.heatmap(corr, mask=mask, annot=False, cmap='Blues', xticklabels=True, yticklabels=True)
 # when looking at a large number of fields, consider using xticklabels=False, yticklabels=False
 # to get a sense of the data
-plt.show()
+
 
 # If not in jupyter notebook and want to wait
+plt.show()
 input('Wait for input...')
 
 # look at fields of interest using a scatter-plot
