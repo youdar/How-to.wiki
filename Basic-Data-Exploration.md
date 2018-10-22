@@ -81,3 +81,5 @@ for f1, f2, v in zip(corr_fields_list_1, corr_fields_list_2, corr_value):
         print('{:<50} : {:<50} : {:.2f}'.format(f1, f2, v)) 
 ```
 ### Reducing dimensionality
+Basic PCA task
+aaa
