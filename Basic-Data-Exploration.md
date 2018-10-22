@@ -1,4 +1,7 @@
-## Plotting correlation matrix 
+## Basic data exploration
+#### Other ref
+[Pedro Marcelino: Comprehensive data exploration with Python](https://www.kaggle.com/pmarcelino/comprehensive-data-exploration-with-python)   
+
 ### Exploring features...
 
 When having a data with mix numeric and non-numeric fields  
