@@ -1,5 +1,5 @@
-##Plotting correlation matrix 
-###Exploring features...
+## Plotting correlation matrix 
+### Exploring features...
 
 When having a data with mix numeric and non-numeric fields  
 - Convert the non-numeric fields to numeric (not using One-Hot encoding method)  
