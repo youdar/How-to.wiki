@@ -65,5 +65,18 @@ cols_to_use = ['ABC','ACD','ABA','ABH']
 ax2 = sns.pairplot(df[cols_to_use], dropna=True)
 
 print(tmp_to_col['ABC'])
-print(tmp_to_col['ACD'])
+print(tmp_to_col['ACD'])  
+
+# Get a list of correlating fields
+# Convert NaN to 0
+sdf = corr.copy().applymap(lambda x: x if not pd.isna(x) else 0)
+#
+sdf = csr_matrix(sdf.values)
+values_pos = find(sdf)
+corr_fields_list_1 = [tmp_to_col[x] for x in corr.index[values_pos[0]]]
+corr_fields_list_2 = [tmp_to_col[x] for x in corr.index[values_pos[1]]]
+corr_value = [tmp_to_col[x] for x in corr.index[values_pos[2]]]
+for f1, f2, v in zip(corr_fields_list_1, corr_fields_list_2, corr_value):
+    if f1 != f2:
+        print('{:<60} : {:<60} : {:4}'.format(f1, f2, v))  
 ```
