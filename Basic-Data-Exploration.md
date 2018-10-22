@@ -80,3 +80,4 @@ for f1, f2, v in zip(corr_fields_list_1, corr_fields_list_2, corr_value):
     if f1 != f2:
         print('{:<50} : {:<50} : {:.2f}'.format(f1, f2, v)) 
 ```
+### Reducing dimensionality
