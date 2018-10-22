@@ -74,7 +74,7 @@ print(tmp_to_col['ACD'])
 # Convert NaN to 0
 sdf = corr.copy().applymap(lambda x: x if not pd.isna(x) else 0)
 # or 
-sdf =  corr.copy().replace(np.nan,0).head()
+sdf = corr.copy().replace(np.nan,0).head()
 #
 sdf = csr_matrix(sdf.values)
 values_pos = find(sdf)
