@@ -9,6 +9,11 @@ When having a data with mix numeric and non-numeric fields
 - Update the data set, without creating new columns     
 - Plot simple heatmap   
 
+Note that it is not quite the best way, what I show here...  
+I converted categorical values to numbers and then used correlation matrix.  
+Consider working on the categorical features separately, and use Chi-Square  
+to evaluate correlation.  
+
 ```python
 import pandas as pd   
 import numpy as np 
