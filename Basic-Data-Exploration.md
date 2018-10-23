@@ -37,7 +37,7 @@ tmp_to_col = dict([x for x in zip(names_opts, col_names)])
 df = df.rename(columns=col_to_tmp)
 
 # Correlation Heapmap, method : {'pearson', 'kendall', 'spearman'}
-corr_matrix = df.corr(method='pearson') 
+corr_matrix = df.corr(method='pearson').abs() 
 # Try to reduce the correlation matrix by removing rows and columns that are not of interest
 corr_matrix = corr_matrix[corr_matrix > 0.9].dropna(how='all' ,axis=1)
 corr_matrix = corr_matrix[corr_matrix > 0.9].dropna(how='all', axis=0)
