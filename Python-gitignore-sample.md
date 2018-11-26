@@ -1,3 +1,4 @@
+```
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -97,3 +98,4 @@ Icon\r\r
 "Icon\r\r"
 "./Icon\r"
 "./Icon\r\r"
+```
