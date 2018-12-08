@@ -81,4 +81,6 @@ print('Done')
 # Packaging code
 After creating the `setup.py`   
 use the `pip install -e path_to_package` to install the package in   
-developer mode (developer mode allows simple update of the package)    
+developer mode (developer mode allows simple update of the package)   
+Do not run `python setup.py`, when I did that the autocomplete functionality   
+of PyCharm did not work well     
