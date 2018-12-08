@@ -77,3 +77,8 @@ impyla_conn.close()
 
 print('Done')
 ```   
+
+# Packaging code
+After creating the `setup.py`   
+use the `pip install -e path_to_package` to install the package in   
+developer mode (developer mode allows simple update of the package)    
