@@ -22,7 +22,7 @@ $ wget http://python.org/ftp/python/2.7.14/Python-2.7.14.tar.xz
 $ tar xf Python-2.7.14.tar.xz
 or
 $ wget http://python.org/ftp/python/2.7.14/Python-2.7.14.tgz
-$ tar -xvzf Python-2.7.14.tgz
+$ tar xvzf Python-2.7.14.tgz
 ```   
 Configure, build, and install into a properly versioned subdirectory:   
 ```
@@ -30,7 +30,7 @@ $ cd Python-2.7.14
 # If you have root permissions:
 $ ./configure --prefix=$PYTHON_BASE/Python-2.7.14 --enable-shared --enable-unicode=ucs4 LDFLAGS="-Wl,-rpath=-rpath=$PYTHON_PREFIX/lib"
 # If not:
-./configure --prefix=$PYTHON_BASE/Python-2.7.14 
+./configure --prefix=$PYTHON_BASE/Python-2.7.14 --enable-optimizations    
 $ make && make install
 # or
 $ make && make altinstall
