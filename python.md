@@ -30,7 +30,7 @@ $ cd Python-2.7.14
 # If you have root permissions:
 $ ./configure --prefix=$PYTHON_BASE/Python-2.7.14 --enable-shared --enable-unicode=ucs4 LDFLAGS="-Wl,-rpath=-rpath=$PYTHON_PREFIX/lib"
 # If not:
-./configure --prefix=$PYTHON_BASE/Python-2.7.14 --enable-optimizations    
+./configure --prefix=$PYTHON_BASE/Python-2.7.14 --enable-optimizations --enable-unicode=ucs4    
 $ make && make install
 # or
 $ make && make altinstall
