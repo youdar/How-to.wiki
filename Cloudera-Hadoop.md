@@ -70,8 +70,8 @@ Example:
 ## Impala SQL
 When creating a table using `CREATE TABLE AS`, if you need to create a partitioned `parquet` table    
 use the following command:   
-> create table db_name.table_name PARTITIONED BY (field_name) STORED AS PARQUET as    
-> select   
+> CREATE TABLE db_name.table_name PARTITIONED BY (field_name) STORED AS PARQUET AS    
+> SELECT   
 > ...   
     
 
