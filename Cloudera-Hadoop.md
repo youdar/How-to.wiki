@@ -44,7 +44,7 @@ os.environ['SPARK_HOME'] = '/opt/cloudera/parcels/CDH/lib/spark'
 
 When using modules in your code, to make sure those module are available when you use PySpark follow the example below:
 
-````
+```
 try:
     # regular import statment
     from source.general_functions.date_time.back_datetime import get_back_date_time
@@ -52,7 +52,7 @@ except ImportError:
     # the local file system location of the function, on the cluster node.
     sys.path.append('/home/youval.dar/youval/dev-hadoop-pyspark/source/general_functions/date_time')
     from back_datetime import get_back_date_time
-```
+```    
 
 ## Impyla
 
@@ -70,9 +70,11 @@ Example:
 ## Impala SQL
 When creating a table using `CREATE TABLE AS`, if you need to create a partitioned `parquet` table    
 use the following command:   
-> create table ai_bi_data_processing.dl_gf_6_3_{name_year_month} PARTITIONED BY (dt) STORED AS PARQUET as    
-> select   
-> ...   
+```
+create table ai_bi_data_processing.dl_gf_6_3_{name_year_month} PARTITIONED BY (dt) STORED AS PARQUET as    
+select   
+...   
+```    
 
 ## General notes 
 Hive JDBC driver : `org.apache.hive.jdbc.HiveDriver`   
