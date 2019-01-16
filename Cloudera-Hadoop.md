@@ -67,6 +67,13 @@ Example:
 >     print x   
 > impyla_curr.close()    
 
+## Impala SQL
+When creating a table using `CREATE TABLE AS`, if you need to create a partitioned `parquet` table    
+use the following command:   
+> create table ai_bi_data_processing.dl_gf_6_3_{name_year_month} PARTITIONED BY (dt) STORED AS PARQUET as    
+> select   
+> ...   
+
 ## General notes 
 Hive JDBC driver : `org.apache.hive.jdbc.HiveDriver`   
 
