@@ -4,11 +4,10 @@ When working in environment that you have no root permissions
 but still need python that is newer than the 2.6.6 that is installed in many corporate machines
 the following method might help
 
-## Installing python in a folder 
+## Installing python on linux (without admin permissions)  
 Based on   
 https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos   
 
-Installing python on linux (without admin permissions)  
 ```
 $ cd
 $ mkdir python
