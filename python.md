@@ -6,8 +6,6 @@ the following method might help
 
 ## Installing python in a folder 
 Based on   
-https://gist.github.com/ckandoth/f25c7469f23e63e34bee346fcb10ec29   
-http://cdb-query.readthedocs.io/en/latest/install_source.html   
 https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos   
 
 Installing python to a local folder   
