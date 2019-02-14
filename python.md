@@ -8,7 +8,7 @@ the following method might help
 Based on   
 https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos   
 
-Installing python to a local folder   
+Installing python on linux (without admin permissions)  
 ```
 $ cd
 $ mkdir python
