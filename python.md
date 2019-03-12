@@ -18,7 +18,9 @@ Copy the python into this new folder and unzip it
 $ wget https://www.python.org/ftp/python/3.7.2/Python-3.7.2.tgz
 $ tar xvf Python-3.7.2.tgz
 $ cd Python-3.7.2
-(Might need to run sudo yum install libffi-devel )   
+(Might need to run:   
+sudo yum install libffi-devel   
+sudo yum install openssl-devel)   
 $ ./configure --enable-unicode=ucs4 --enable-shared --enable-optimizations --with-ensurepip=install --prefix=/home/user/python/Python-3.7.2 LDFLAGS="-Wl,-rpath=/home/user/python/Python-3.7.2/lib"
 $ make && make altinstall
 ```   
