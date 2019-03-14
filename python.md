@@ -15,19 +15,24 @@ $ export PYTHON_BASE="$HOME/python"
 ```   
 Copy the python into this new folder and unzip it   
 ```
-$ wget https://www.python.org/ftp/python/3.7.2/Python-3.7.2.tgz
-$ tar xvf Python-3.7.2.tgz
-$ cd Python-3.7.2
+$ wget https://www.python.org/ftp/python/3.6.8/Python-3.6.8.tgz
+$ tar xvf Python-3.6.8.tgz
+$ cd Python-3.6.8
 (Might need to run:   
-sudo yum install libffi-devel   
-sudo yum install openssl-devel)   
-$ ./configure --enable-unicode=ucs4 --enable-shared --enable-optimizations --with-ensurepip=install --prefix=/home/user/python/Python-3.7.2 LDFLAGS="-Wl,-rpath=/home/user/python/Python-3.7.2/lib"
+sudo yum install yum-utils 
+sudo yum-builddep python 
+sudo yum install -y libffi-devel
+sudo yum install openssl-devel
+
+At last try, the same process did not work for python 3.7.2
+)   
+$ ./configure --enable-unicode=ucs4 --enable-shared --enable-optimizations --with-ensurepip=install --prefix=/home/user/python/Python-3.6.8 LDFLAGS="-Wl,-rpath=/home/user/python/Python-3.6.8/lib"
 $ make && make altinstall
 ```   
 Add to `.bash_profile`   
 ```
-export PYTHON27="$HOME/python/Python-3.7.2/bin"
-PATH=$PATH:$PYTHON37
+export PYTHON27="$HOME/python/Python-3.6.8/bin"
+PATH=$PATH:$PYTHON36
 export PATH
 ```   
 Make sure the latest setuptools and pip are installed and install packages:     
