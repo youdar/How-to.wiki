@@ -24,6 +24,10 @@ sudo yum-builddep python
 sudo yum install -y libffi-devel
 sudo yum install openssl-devel
 
+need to run:
+yum install sqlite-devel 
+in order to be able to use sqlite3
+
 At last try, the same process did not work for python 3.7.2
 )   
 $ ./configure --with-sqlite3 --enable-unicode=ucs4 --enable-shared --enable-optimizations --with-ensurepip=install --prefix=/home/user/python/Python-3.6.8 LDFLAGS="-Wl,-rpath=/home/user/python/Python-3.6.8/lib"
