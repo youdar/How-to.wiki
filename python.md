@@ -26,7 +26,7 @@ sudo yum install openssl-devel
 
 At last try, the same process did not work for python 3.7.2
 )   
-$ ./configure --with-sqlite3 --enable-loadable-sqlite3-extensions --enable-unicode=ucs4 --enable-shared --enable-optimizations --with-ensurepip=install --prefix=/home/user/python/Python-3.6.8 LDFLAGS="-Wl,-rpath=/home/user/python/Python-3.6.8/lib"
+$ ./configure --with-sqlite3 --enable-unicode=ucs4 --enable-shared --enable-optimizations --with-ensurepip=install --prefix=/home/user/python/Python-3.6.8 LDFLAGS="-Wl,-rpath=/home/user/python/Python-3.6.8/lib"
 $ make && make altinstall
 ```   
 Add to `.bash_profile`   
