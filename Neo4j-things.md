@@ -8,3 +8,5 @@ Often one wants to test several graph models to do that do:
 - Then start Neo4j: `$NEO4J_HOME/bin/neo4j stop`    
 
 ### Setting AWS Neo4j Community instance
+* [Installation process](https://neo4j.com/docs/operations-manual/current/configuration/file-locations/) 
+* [Download page](https://neo4j.com/download-center/#releases) 
