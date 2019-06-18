@@ -10,3 +10,4 @@ Often one wants to test several graph models to do that do:
 ### Setting AWS Neo4j Community instance
 * [Installation process](https://neo4j.com/docs/operations-manual/current/configuration/file-locations/) 
 * [Download page](https://neo4j.com/download-center/#releases) 
+* [Hosting Neo4j on EC2 on AWS﻿﻿](https://neo4j.com/developer/neo4j-cloud-aws-ec2-ami/)
