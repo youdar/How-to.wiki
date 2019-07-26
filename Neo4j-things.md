@@ -19,7 +19,7 @@ Depending on your company security, your company DevOpts might need to setup the
 the proper connection to the production environment.  
 The machine need to have Web certificate otherwise some browsers might have issue connecting to the Neo4j  
 
-Setting Neo4j on EC2 
+Setting Neo4j on EC2
 - [Neo4j Installation link](https://neo4j.com/docs/operations-manual/current/installation/)
   - CentOS [link](https://neo4j.com/docs/operations-manual/current/installation/linux/rpm/#linux-yum)  
 - Create a [web certificate](https://medium.com/neo4j/getting-certificates-for-neo4j-with-letsencrypt-a8d05c415bbd) (This process did not work and we issued a Jira to find an alternative)
@@ -33,10 +33,10 @@ Setting Neo4j on EC2
        - sudo yum install certbot 
   - Certificate is stored at /etc/letsencrypt 
   - To Renew certificate run sudo certbot renew 
-- Initial [password setup](https://neo4j.com/docs/operations-manual/current/configuration/set-initial-password/) 
-- [User creation](https://neo4j.com/docs/operations-manual/current/tutorial/role-based-access-control/) in Cypher (Can do it from Cypher after have ability to log into interface) 
+- Initial [password setup](https://neo4j.com/docs/operations-manual/current/configuration/set-initial-password) 
+- [User creation](https://neo4j.com/docs/operations-manual/current/tutorial/role-based-access-control) in Cypher (Can do it from Cypher after have ability to log into interface) 
   - This can be done using commands or the UI (see UI image in references) 
-  - For [Community Edition](https://neo4j.com/docs/operations-manual/current/reference/user-management-community-edition/)  
+  - For [Community Edition](https://neo4j.com/docs/operations-manual/current/reference/user-management-community-edition)  
   - List of commands: 
     - Create a user: CALL dbms.security.createUser('[user_name](https://neo4j.com/docs/operations-manual/current/authentication-authorization/native-user-role-management/native-roles/)', 'temp_password, true)  
     - Add roles: (For community additions all users are admins) CALL dbms.security.addRoleToUser('user_role', 'user_name') 
