@@ -20,7 +20,7 @@ the proper connection to the production environment.
 The machine need to have Web certificate otherwise some browsers might have issue connecting to the Neo4j  
 
 Setting Neo4j on EC2 
-- [Neo4j Installation link](https://neo4j.com/docs/operations-manual/current/installation/]
+- [Neo4j Installation link](https://neo4j.com/docs/operations-manual/current/installation/)
   - CentOS [link](https://neo4j.com/docs/operations-manual/current/installation/linux/rpm/#linux-yum)  
 - Create a [web certificate](https://medium.com/neo4j/getting-certificates-for-neo4j-with-letsencrypt-a8d05c415bbd) (This process did not work and we issued a Jira to find an alternative)
   - Neo4j related issues: [Getting Certificates for Neo4j with LetsEncrypt](https://medium.com/neo4j/getting-certificates-for-neo4j-with-letsencrypt-a8d05c415bbd)  
