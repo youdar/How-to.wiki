@@ -28,7 +28,7 @@ Setting Neo4j on EC2
        - yum remove epel-release 
        - yum clean all 
        - sudo yum -y install yum-utils 
-       - sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm 
+       - [sudo yum install](https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm) 
        - yum-config-manager --enable rhui-us-west-2-rhel-server-extras rhui-us-west-2-rhel-server-optional 
        - sudo yum install certbot 
   - Certificate is stored at /etc/letsencrypt 
@@ -56,12 +56,12 @@ Setting Neo4j on EC2
       - dbms.connectors.default_listen_address=0.0.0.0 
       - dbms.connector.https.enabled=true 
       - connector.https.listen_address=:7473 
-      - Need to restart after this operation 
-- Basic operations: 
-      - $ sudo service neo4j start 
-      - $ sudo service neo4j stop 
-      - $ sudo service neo4j restart 
-      - $ sudo service neo4j status 
-      - On Mac: 
-        - $ <NEO4J_HOME>/bin/neo4j start 
-- Try to connect on https://host_name:7473/browser/ 
+      - Need to restart after this operation  
+- Basic operations:  
+      - $ sudo service neo4j start  
+      - $ sudo service neo4j stop  
+      - $ sudo service neo4j restart  
+      - $ sudo service neo4j status  
+      - On Mac:  
+        - $ <NEO4J_HOME>/bin/neo4j start  
+- Try to connect on https://host_name:7473/browser/  
