@@ -21,9 +21,9 @@ The machine need to have Web certificate otherwise some browsers might have issu
 
 Setting Neo4j on EC2 
 - [Neo4j Installation link](https://neo4j.com/docs/operations-manual/current/installation/]
-  - CentOS link 
-- Create a web certificate (This process did not work and we issued a Jira to find an alternative)
-  - Neo4j related issues: Getting Certificates for Neo4j with LetsEncrypt  
+  - CentOS [link](https://neo4j.com/docs/operations-manual/current/installation/linux/rpm/#linux-yum)  
+- Create a [web certificate](https://medium.com/neo4j/getting-certificates-for-neo4j-with-letsencrypt-a8d05c415bbd) (This process did not work and we issued a Jira to find an alternative)
+  - Neo4j related issues: [Getting Certificates for Neo4j with LetsEncrypt](https://medium.com/neo4j/getting-certificates-for-neo4j-with-letsencrypt-a8d05c415bbd)  
     - If having issues the: 
        - yum remove epel-release 
        - yum clean all 
@@ -33,12 +33,12 @@ Setting Neo4j on EC2
        - sudo yum install certbot 
   - Certificate is stored at /etc/letsencrypt 
   - To Renew certificate run sudo certbot renew 
-- Initial password setup 
-- User creation in Cypher (Can do it from Cypher after have ability to log into interface) 
-  - This can be done using commands or the UI (see UI image in references)
-  - For Community Edition
-  - List of commands:
-    - Create a user: CALL dbms.security.createUser('user_name', 'temp_password, true) 
+- Initial [password setup](https://neo4j.com/docs/operations-manual/current/configuration/set-initial-password/) 
+- [User creation](https://neo4j.com/docs/operations-manual/current/tutorial/role-based-access-control/) in Cypher (Can do it from Cypher after have ability to log into interface) 
+  - This can be done using commands or the UI (see UI image in references) 
+  - For [Community Edition](https://neo4j.com/docs/operations-manual/current/reference/user-management-community-edition/)  
+  - List of commands: 
+    - Create a user: CALL dbms.security.createUser('[user_name](https://neo4j.com/docs/operations-manual/current/authentication-authorization/native-user-role-management/native-roles/)', 'temp_password, true)  
     - Add roles: (For community additions all users are admins) CALL dbms.security.addRoleToUser('user_role', 'user_name') 
     - Change password: CALL dbms.security.changePassword('...') 
     - List users: CALL dbms.security.listUsers() 
@@ -51,17 +51,17 @@ Setting Neo4j on EC2
       - Uncommenting dbms.allow_upgrade=true after upgrades, 
       - follow by sudo service neo4j restart 
       - then comment back 
-    - To Allow remote web connection:
-      - Uncomment dbms:
-      - dbms.connectors.default_listen_address=0.0.0.0
-      - dbms.connector.https.enabled=true
-      - connector.https.listen_address=:7473
-      - Need to restart after this operation
-- Basic operations:
-      - $ sudo service neo4j start
-      - $ sudo service neo4j stop
-      - $ sudo service neo4j restart
-      - $ sudo service neo4j status
-      - On Mac:
-        - $ <NEO4J_HOME>/bin/neo4j start
-- Try to connect on https://host_name:7473/browser/
+    - To Allow remote web connection: 
+      - Uncomment dbms: 
+      - dbms.connectors.default_listen_address=0.0.0.0 
+      - dbms.connector.https.enabled=true 
+      - connector.https.listen_address=:7473 
+      - Need to restart after this operation 
+- Basic operations: 
+      - $ sudo service neo4j start 
+      - $ sudo service neo4j stop 
+      - $ sudo service neo4j restart 
+      - $ sudo service neo4j status 
+      - On Mac: 
+        - $ <NEO4J_HOME>/bin/neo4j start 
+- Try to connect on https://host_name:7473/browser/ 
