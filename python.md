@@ -7,6 +7,7 @@ the following method might help
 ## Installing python on linux (without admin permissions)  
 Based on   
 https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos   
+For older CentOS look at https://benad.me/blog/2018/07/17/python-3.7-on-centos-6/
 
 ```
 $ cd
