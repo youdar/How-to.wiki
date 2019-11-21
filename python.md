@@ -4,8 +4,8 @@ When working in environment that you have no root permissions
 but still need python that is newer than the 2.6.6 that is installed in many corporate machines
 the following method might help
 
-## Problem installing `thrift_sasl`  
->>> yum install gcc-c++ python-devel.x86_64 cyrus-sasl-devel.x86_64  
+## Problem installing _thrift_sasl_  
+> yum install gcc-c++ python-devel.x86_64 cyrus-sasl-devel.x86_64  
 
 ## Installing python on linux (without admin permissions)  
 Based on   
