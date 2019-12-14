@@ -86,3 +86,10 @@ use the `pip install -e path_to_package` to install the package in
 developer mode (developer mode allows simple update of the package)   
 Do not run `python setup.py`, when I did that the autocomplete functionality   
 of PyCharm did not work well     
+
+# Installing particular version of python 3 on Mac
+There are several issues with using particular versions of python 3 on Mac 
+- 3.7 have issues connecting to Impala, something to do with thrift-sasl (which anyway need special care) 
+- 3.6 have "ssl errors" 
+I did not try 3.8 yet
+3.5 appears to work best
