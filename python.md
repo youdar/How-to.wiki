@@ -87,10 +87,5 @@ developer mode (developer mode allows simple update of the package)
 Do not run `python setup.py`, when I did that the autocomplete functionality   
 of PyCharm did not work well     
 
-# Installing particular version of python 3 on Mac from tar
-There are several issues with using particular versions of python 3 on Mac 
-- 3.7 have issues connecting to Impala, something to do with thrift-sasl (which anyway need special care) 
-- 3.6 have "ssl errors"   
 
-Try to use the python .pkg to install, and try to use ibis instead of impyla since it works on the 3.7
 
