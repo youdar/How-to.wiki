@@ -88,3 +88,16 @@ Finding table size
 select num_rows from all_tables where lower(table_name) = 'table name';  
 ```   
  
+### Sqlite
+When running a script from command line:  
+```
+$ sqlite3 db_name.db ".read 'path/script.txt' "
+```   
+The script can contain something like:  
+'''
+create table table_name (field_1 text, field_2 text, field_3 text);
+.mode tabs
+.import data_path table_name
+delete from table_name where rowid=1;
+create index if not exists idx on table_name(field_1)
+'''  
