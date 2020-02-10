@@ -87,7 +87,7 @@ developer mode (developer mode allows simple update of the package)
 Do not run `python setup.py`, when I did that the autocomplete functionality   
 of PyCharm did not work well     
 
-# Execute command line script that continue to run after python script is done
+## Execute command line script that continue to run after python script is done
 ```
 import os
 import subprocess
