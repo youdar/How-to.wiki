@@ -87,5 +87,17 @@ developer mode (developer mode allows simple update of the package)
 Do not run `python setup.py`, when I did that the autocomplete functionality   
 of PyCharm did not work well     
 
+# Execute command line script that continue to run after python script is done
+```
+import os
+import subprocess
 
+# create script_file sh_fn
+with open(sh_fn, 'wt') as f:
+    f.write(shell_scripts_string)
+devnull = open(os.devnull, 'wb')
+subprocess.call(['chmod', '755', sh_fn])
+p = subprocess.Popen(['nohup', sh_fn], stdout=devnull, stderr=devnull)
+print(p.pid)
+```  
 
