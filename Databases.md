@@ -66,6 +66,10 @@ n_of_chat -= 1 when ever any chat ends
 
 ```      
 
+* Identifying and closing locked connections  
+```
+
+```   
 
 
 ### Oracle
