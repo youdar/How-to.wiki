@@ -68,7 +68,14 @@ n_of_chat -= 1 when ever any chat ends
 
 * Identifying and closing locked connections  
 ```
+SELECT node_names, object_name, lock_mode, lock_scope 
+FROM LOCKS;
 
+SELECT current_statement, last_statement, client_os_user_name, session_id 
+FROM sessions
+WHERE user_name='<user name>';
+
+SELECT CLOSE_SESSION ( '<session id>' );
 ```   
 
 
