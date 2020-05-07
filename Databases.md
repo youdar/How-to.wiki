@@ -77,7 +77,7 @@ WHERE user_name='<user name>';
 
 SELECT CLOSE_SESSION ( '<session id>' );
 ```   
-* Get complete create statement
+* Get complete create statement.  
 `SELECT export_objects('', 'database.table_name');`. 
 
 ### Oracle
