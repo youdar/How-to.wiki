@@ -2,7 +2,8 @@
 
 ## Connect Pycharm to Cloud Services
 Some of the cloud solution use Jupiter notebooks or other tools that are ok for playing around but might not be as convenient and efficient for solution development as PyCharm.  
-### Connect Pycharm to Google Cloud 
+### Connect Pycharm to Google Cloud  
+[how-to-use-pycharm-with-google-compute-engine](https://stackoverflow.com/questions/48963665/how-to-use-pycharm-with-google-compute-engine)
 
 
 ## Setup to work with svn and private ssh key
