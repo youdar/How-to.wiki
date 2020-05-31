@@ -1,5 +1,10 @@
 # Pycharm related tip and tricks
 
+## Connect Pycharm to Cloud Services
+Some of the cloud solution use Jupiter notebooks or other tools that are ok for playing around but might not be as convenient and efficient for solution development as PyCharm.  
+### Connect Pycharm to Google Cloud 
+
+
 ## Setup to work with svn and private ssh key
 
 * Use **puttygen** to generate SSH-2 RSA private and public keys (do not use pass-phrase)
