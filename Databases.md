@@ -78,7 +78,9 @@ WHERE user_name='<user name>';
 SELECT CLOSE_SESSION ( '<session id>' );
 ```   
 * Get complete create statement.  
-`SELECT export_objects('', 'database.table_name');`. 
+`SELECT export_objects('', 'database.table_name');`.  
+* Connections info:  
+`select * from v_monitor.sessions;`  
 
 ### Oracle
 Finding information on a table
