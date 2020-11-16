@@ -16,10 +16,6 @@
 >   from dc_requests_issued   
 >   where   
 >     request ilike 'insert%'   
-
-### PostGres 
-#### Install on Linux 
-
 >     and request ilike '%qos.enriched_acme_cdrs%'   
 >   order by time desc;   
 
@@ -119,3 +115,6 @@ create table table_name (field_1 text, field_2 text, field_3 text);
 delete from table_name where rowid=1;
 create index if not exists idx on table_name(field_1)
 ```  
+
+### PostGres 
+#### Install on Linux 
