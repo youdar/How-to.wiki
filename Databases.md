@@ -119,6 +119,8 @@ create index if not exists idx on table_name(field_1)
 ### PostGres 
 #### Install on Linux 
 
+Based on: https://www.postgresqltutorial.com/install-postgresql-linux/
+
 ```
 sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
