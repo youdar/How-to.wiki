@@ -16,6 +16,10 @@
 >   from dc_requests_issued   
 >   where   
 >     request ilike 'insert%'   
+
+### PostGres 
+#### Install on Linux 
+
 >     and request ilike '%qos.enriched_acme_cdrs%'   
 >   order by time desc;   
 
