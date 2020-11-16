@@ -6,4 +6,7 @@ __Things to do:__
 4. SSH keys creation  
 6. Put SSH keys in GitHub  
 7. Set google as the Mac default Email and Calendar  
+
+## Google Cloud 
+Note that when working GCP the .zsh works instead of .bash_profile    
  
