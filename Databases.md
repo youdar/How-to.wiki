@@ -116,7 +116,7 @@ delete from table_name where rowid=1;
 create index if not exists idx on table_name(field_1)
 ```  
 
-### PostGres 
+### Postgres 
 #### Install on Linux 
 
 Based on: https://www.postgresqltutorial.com/install-postgresql-linux/
@@ -128,3 +128,18 @@ sudo apt-get install wget
 sudo apt-get update
 sudo apt-get install postgresql
 ```  
+
+#### DataGrip remote connection
+To setup remote DataGrip connection to postgres on Goolge Compute engine  
+I followed the instruction in from:[BigBinary](https://blog.bigbinary.com/2016/01/23/configure-postgresql-to-allow-remote-connection.html)   
+
+Edited: `/etc/postgresql/13/main/postgresql.conf`   
+Uncommented `#listen_addresses = 'localhost'` and changed to `listen_addresses = '*'`  
+
+Added to `/etc/postgresql/13/main/pg_hba.conf`  
+```
+host    all             all            0.0.0.0/0                    md5
+host    all             all            ::/0                         md5
+```   
+
+Restarted postgres: `sudo systemctl restart postgresql`  
