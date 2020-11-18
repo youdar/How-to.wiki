@@ -131,7 +131,7 @@ sudo apt-get install postgresql
 
 #### DataGrip remote connection
 To setup remote DataGrip connection to postgres on Goolge Compute engine  
-First in the Google Compute Engine VNC Control, firewall setup, add posrtgres 5432 port, in a similar way to the 
+First in the Google Compute Engine [VNC Control, firewall](https://console.cloud.google.com/networking/firewalls/list) setup, add posrtgres 5432 port, in a similar way to the 
 way port 22 is setup.
 I followed the instruction in from:[BigBinary](https://blog.bigbinary.com/2016/01/23/configure-postgresql-to-allow-remote-connection.html)   
 
