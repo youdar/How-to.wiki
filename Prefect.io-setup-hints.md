@@ -10,7 +10,7 @@ Using instruction from:
 * https://docs.prefect.io/core/getting_started/installation.html
 * https://docs.prefect.io/api/latest/cli/server.html#start  
 
-```bash
+```bash   
 pip3 install prefect
 pip3 install "prefect[aws, google, dev, redis, viz]"
 ```   
@@ -27,6 +27,7 @@ Docker and Docker-compose are needed to run Prefect server
 <details>  
   <summary>Installing Docker and starting Prefect </summary>  
    ```bash   
+
    sudo yum install -y yum-utils
    
    sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
