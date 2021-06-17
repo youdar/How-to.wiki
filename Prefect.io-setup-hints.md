@@ -71,7 +71,7 @@ Docker and Docker-compose are needed to run Prefect server
    # Starting server
    prefect backend server
    # if you need to adjust options like the UI port, check https://docs.prefect.io/api/latest/cli/server.html#start 
-   prefect server start
+   prefect server start --detach  
    
    
    
