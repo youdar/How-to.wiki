@@ -26,6 +26,7 @@ Docker and Docker-compose are needed to run Prefect server
 
 <details>  
   <summary>Installing Docker and starting Prefect </summary>  
+
    ```bash   
 
    sudo yum install -y yum-utils
