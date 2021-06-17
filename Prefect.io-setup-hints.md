@@ -1,0 +1,85 @@
+# Prefect.io setup hints
+While you should refer to the Prefect documentation, this page provides some solutions in  
+cases where things to not work as expected.  
+
+Setup a Prefect.io on services like AWS, with Linux CentOs 7   
+Need python version >= 3.6 (2021-06-17)  
+
+### Installing Prefect 
+Using instruction from:    
+* https://docs.prefect.io/core/getting_started/installation.html
+* https://docs.prefect.io/api/latest/cli/server.html#start  
+
+```bash
+pip3 install prefect
+pip3 install "prefect[aws, google, dev, redis, viz]"
+```   
+
+### Installing Docker 
+Docker and Docker-compose are needed to run Prefect server
+
+* Based on: https://docs.docker.com/engine/install/centos/   
+* (Uninstalling docker: https://docs.docker.com/engine/install/centos/#uninstall-docker-engine)   
+* Post install steps: https://docs.docker.com/engine/install/linux-postinstall/   
+* Allow running docker not as root: https://docs.docker.com/engine/security/rootless/   
+
+
+<details>  
+  <summary>Installing Docker and starting Prefect </summary>  
+   sudo yum install -y yum-utils
+   
+   sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+   # Returns: repo saved to /etc/yum.repos.d/docker-ce.reposudo
+   sudo yum install docker-ce docker-ce-cli containerd.io
+   
+   # If you get errors for missing components
+   cd tmp
+   wget http://mirror.centos.org/centos/7/extras/x86_64/Packages/fuse-overlayfs-0.7.2-6.el7_8.x86_64.rpm
+   sudo yum localinstall fuse-overlayfs-0.7.2-6.el7_8.x86_64.rpm  
+   wget http://mirror.centos.org/centos/7/extras/x86_64/Packages/slirp4netns-0.4.3-4.el7_8.x86_64.rpm
+   sudo yum localinstall slirp4netns-0.4.3-4.el7_8.x86_64.rpm
+   
+   sudo yum install docker-ce docker-ce-cli containerd.io
+      
+   # Start Docker
+   sudo systemctl start docker
+   # Verify Doscker
+   sudo docker run hello-world
+   
+   # Configure to start on boot
+   sudo systemctl enable docker.service
+   sudo systemctl enable containerd.service
+   
+   # Create docker users group
+   sudo groupadd docker
+   sudo usermod -aG docker $USER
+   newgrp docker
+      
+   # install Docker composer
+   sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+   sudo chmod 755 /usr/local/bin/docker-compose
+   sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
+   sudo mount /tmp -o remount,exec
+   sudo docker-compose --version
+   
+   # Add to .bash_profile
+   alias docker-compose="TMPDIR=${HOME}/tmp docker-compose"
+   
+   # Starting server
+   prefect backend server
+   # if you need to adjust options like the UI port, check https://docs.prefect.io/api/latest/cli/server.html#start 
+   prefect server start
+   
+   
+   
+   # Run the Docker daemon as a non-root user (Rootless mode)
+   # You must install newuidmap and newgidmap on the host.  
+   These commands are provided by the uidmap package on most distros.
+   
+   /etc/subuid and /etc/subgid should contain at least 65,536 subordinate UIDs/GIDs for the user.
+   In the following example, the user testuser has 65,536 subordinate UIDs/GIDs (231072-296607).
+   
+   # Add user.max_user_namespaces=28633 to /etc/sysctl.conf (or /etc/sysctl.d) and run sudo sysctl --system.
+   systemctl --user does not work by default. Run dockerd-rootless.sh directly without systemd.
+
+</details>  
