@@ -26,6 +26,7 @@ Docker and Docker-compose are needed to run Prefect server
 
 <details>  
   <summary>Installing Docker and starting Prefect </summary>  
+   ```bash   
    sudo yum install -y yum-utils
    
    sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
@@ -80,6 +81,7 @@ Docker and Docker-compose are needed to run Prefect server
    In the following example, the user testuser has 65,536 subordinate UIDs/GIDs (231072-296607).
    
    # Add user.max_user_namespaces=28633 to /etc/sysctl.conf (or /etc/sysctl.d) and run sudo sysctl --system.
-   systemctl --user does not work by default. Run dockerd-rootless.sh directly without systemd.
+   systemctl --user does not work by default. Run dockerd-rootless.sh directly without systemd.  
+   ```   
 
 </details>  
