@@ -87,3 +87,5 @@ Docker and Docker-compose are needed to run Prefect server
    ```   
 
 </details>  
+
+### Setting up Prefect on a VM like AWS Google compute engine  
