@@ -140,11 +140,10 @@ One every machine you should install:
 3. setup the  config.toml with Prefect server ip  
 4. run "prefect backend server"  
 5. start agent:  
-   "prefect agent docker start" (if docker is installed)   
-   "prefect agent local start" (if docker is installed)   
-   Might need to add "--agent-address http://<Server IP>:8080"   
-   AFTER RUNNING LOOK AT THE UI, IT WILL SHOW THE LABEL YOUR COMPUTER CREATES   
-   ADD  "--label <computer label" 
+   - "prefect agent docker start" (if docker is installed)   
+   - "prefect agent local start" (if docker is installed)   
+   - Might need to add "--agent-address http://<Server IP>:8080"   
+   - AFTER RUNNING LOOK AT THE UI, IT WILL SHOW THE LABEL YOUR COMPUTER CREATES ADD  "--label <computer label" to the agent start  command
 6. See below how to make the agent persist    
 7. You should **not** do "prefect server start"  
 8. install docker if your flows depend on it   
