@@ -89,3 +89,37 @@ Docker and Docker-compose are needed to run Prefect server
 </details>  
 
 ### Setting up Prefect on a VM like AWS Google compute engine  
+This will include 
+1) installing Prefect Server on a VM    
+2) installing agent on each of the machines you want to connect to the VM  
+
+#### On the server   
+create `config.toml` file in the `.prefect` folder with:   
+
+<details>   
+    ```   
+    cd .prefect/
+    ls -l
+    vi config.toml
+    # add to config file the following:
+    [server]
+    host = "http://<server ip>"
+    port = "4200"
+    host_port = "4200"
+ 
+    [server.ui]
+    apollo_url="http://<server ip>:4200/graphql"
+ 
+    # Save and exit config.toml
+ 
+    # restart server (https://docs.prefect.io/api/latest/cli/server.html#start)
+    prefect server stop
+    prefect agent docker start --detach
+    prefect backend server
+ 
+    # Start agent
+    prefect agent docker start
+ 
+    # Ctrl-C might be  needed to close window
+    ```
+</details>   
