@@ -97,8 +97,7 @@ This will include
 create `config.toml` file in the `.prefect` folder with:   
 
 <details>   
-
-    ```      
+     
     cd .prefect/
     ls -l
     vi config.toml
@@ -122,5 +121,5 @@ create `config.toml` file in the `.prefect` folder with:
     prefect agent docker start
  
     # Ctrl-C might be  needed to close window
-    ```
+
 </details>   
