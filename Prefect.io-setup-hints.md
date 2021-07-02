@@ -97,7 +97,8 @@ This will include
 create `config.toml` file in the `.prefect` folder with:   
 
 <details>   
-    ```   
+
+    ```bash   
     cd .prefect/
     ls -l
     vi config.toml
