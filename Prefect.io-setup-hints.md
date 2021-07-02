@@ -127,7 +127,7 @@ create `config.toml` file in the `.prefect` folder with:
 
 In your browser:   
 - go to http://<server ip>:8080/home  
-- click on "Getting started" → "PREFECT SERVER" and in step 2 enter "http://<server ip>:4200/graphql" and click "Connect"
+- click on "Getting started" → "PREFECT SERVER" and in step 2 enter "http://<server_ip>:4200/graphql" and click "Connect"
 - Refresh the page and click, in the top right side of the page, verify that it show connection to the Prefect remote server  
 - Next if you click on "Dashboard" → "AGENTS", you should see one agent show up   
 
@@ -142,7 +142,7 @@ One every machine you should install:
 5. start agent:  
    - "prefect agent docker start" (if docker is installed)   
    - "prefect agent local start" (if docker is installed)   
-   - Might need to add "--agent-address http://<Server IP>:8080"   
+   - Might need to add "--agent-address http://<Server_IP>:8080"   
    - AFTER RUNNING LOOK AT THE UI, IT WILL SHOW THE LABEL YOUR COMPUTER CREATES 
      ADD  "--label <computer label>" to the agent start command   
 6. See below how to make the agent persist    
