@@ -11,3 +11,4 @@ Welcome to the How-to wiki!
 [Basic Data Exploration](https://github.com/youdar/How-to/wiki/Basic-Data-Exploration)    
 [Neo4j things](https://github.com/youdar/How-to/wiki/Neo4j-things)    
 [Google Cloud Compute engine](https://github.com/youdar/How-to/wiki/Google-Cloud-Compute-engine)  
+[Prefect.io](https://github.com/youdar/How-to/wiki/Prefect.io-setup-hints) 
