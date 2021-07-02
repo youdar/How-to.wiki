@@ -97,6 +97,7 @@ This will include
 create `config.toml` file in the `.prefect` folder with:   
 
 <details>   
+<summary>Setting config.toml </summary>  
      
     cd .prefect/
     ls -l
@@ -123,3 +124,29 @@ create `config.toml` file in the `.prefect` folder with:
     # Ctrl-C might be  needed to close window
 
 </details>   
+
+In your browser:   
+- go to http://<server ip>:8080/home  
+- click on "Getting started" → "PREFECT SERVER" and in step 2 enter "http://<server ip>:4200/graphql" and click "Connect"
+- Refresh the page and click, in the top right side of the page, verify that it show connection to the Prefect remote server  
+- Next if you click on "Dashboard" → "AGENTS", you should see one agent show up   
+
+#### On each of the machines  
+
+One every machine you should install:
+
+1. install prefect  
+2. setup backend.toml  
+3. setup the  config.toml with Prefect server ip  
+4. run "prefect backend server"  
+5. start agent:  
+   "prefect agent docker start" (if docker is installed)   
+   "prefect agent local start" (if docker is installed)   
+   Might need to add "--agent-address http://<Server IP>:8080"   
+   AFTER RUNNING LOOK AT THE UI, IT WILL SHOW THE LABEL YOUR COMPUTER CREATES   
+   ADD  "--label <computer label" 
+6. See below how to make the agent persist    
+7. You should **not** do "prefect server start"  
+8. install docker if your flows depend on it   
+
+
