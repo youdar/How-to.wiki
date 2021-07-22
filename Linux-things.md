@@ -22,7 +22,11 @@
 * `nohup` Run a command in the background
 
 Search for a string in many tgz files
-* `find . -name "*.tgz" | xargs zgrep -a ncs_from`
+* `find . -name "*.tgz" | xargs zgrep -a ncs_from`  
+
+Temporarily disable history logging:  
+* disable: `set +o history`  
+* enable: `set -o history`  
 
 Delete files with a particular extension 
 
