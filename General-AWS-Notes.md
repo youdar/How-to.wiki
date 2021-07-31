@@ -1,8 +1,9 @@
 # General AWS Notes 
 ### Note related to issues found while starting EC2 instance
 
-__No `pip3` (and general update)__
-Ubuntu instance (g4dn)  
+__No pip3 (and general update)__   
+   
+Ubuntu instance (g4dn)   
 ```bash 
 sudo apt update 
 sudo apt upgrade
