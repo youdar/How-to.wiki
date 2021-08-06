@@ -1,4 +1,4 @@
-# General AWS Notes 
+# General AWS Notes  
 ### Note related to issues found while starting EC2 instance
 
 __No pip3 (and general update)__   
@@ -11,3 +11,16 @@ sudo apt install -y python3-pip python3 python3-setuptools build-essential libss
 
 sudo reboot
 ```   
+
+__Create a new user__    
+SSH to the new instance using the `ubuntu` username   
+then:   
+```bash   
+sudo adduser <user name> --disabled-password
+sudo su - <user name>
+mkdir .ssh
+chmod 700 .ssh
+touch .ssh/authorized_keys
+chmod 600 .ssh/authorized_keys
+sudo passwd <user name>
+sudo usermod -aG sudo <user name>
