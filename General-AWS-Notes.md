@@ -16,6 +16,7 @@ sudo reboot
 
 __Create a new user__    
 [Based on AWS instructions](https://aws.amazon.com/premiumsupport/knowledge-center/new-user-accounts-linux-instance/)   
+
 SSH to the new instance using the `ubuntu` username   
 then:   
 ```bash   
@@ -29,3 +30,10 @@ chmod 600 .ssh/authorized_keys
 # Create other directories and rsa keys 
 exit
 sudo reboot
+```   
+
+__Connection to Prefect.io__     
+Add to `crontab`: `@reboot nohup prefect agent local start  --key "<Key>" > ~/tmp/prefect_agent.log &`   
+and run `nohup prefect agent local start  --key "<Key>" > ~/tmp/prefect_agent.log &`   
+You should be able to see the agent in Prefect.io dashboard  
+  
