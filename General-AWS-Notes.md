@@ -13,6 +13,7 @@ sudo reboot
 ```   
 
 __Create a new user__    
+[Based on AWS instructions](https://aws.amazon.com/premiumsupport/knowledge-center/new-user-accounts-linux-instance/)   
 SSH to the new instance using the `ubuntu` username   
 then:   
 ```bash   
