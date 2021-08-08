@@ -24,5 +24,6 @@ mkdir .ssh
 chmod 700 .ssh
 touch .ssh/authorized_keys
 chmod 600 .ssh/authorized_keys
-sudo passwd <user name>
-sudo usermod -aG sudo <user name>
+# Create other directories and rsa keys 
+exit
+sudo reboot
