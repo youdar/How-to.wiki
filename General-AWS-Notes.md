@@ -18,6 +18,7 @@ SSH to the new instance using the `ubuntu` username
 then:   
 ```bash   
 sudo adduser <user name> --disabled-password
+sudo usermod -aG sudo <user name>
 sudo su - <user name>
 mkdir .ssh
 chmod 700 .ssh
