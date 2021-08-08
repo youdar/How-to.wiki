@@ -29,6 +29,9 @@ touch .ssh/authorized_keys
 chmod 600 .ssh/authorized_keys
 # Create other directories and rsa keys 
 exit
+# setup the  <user name> password
+sudo passwd  <user name>
+
 sudo reboot
 ```   
 
