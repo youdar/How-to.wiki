@@ -1,9 +1,11 @@
 # General AWS Notes  
 ### Note related to issues found while starting EC2 instance
 
+When creating an Ubuntu instance, use Ubuntu version of 20 or higher, otherwise the python version will be old   
+and you will need to upgrade it.
+
 __No pip3 (and general update)__   
    
-Ubuntu instance (g4dn)   
 ```bash 
 sudo apt-get update && sudo apt-get dist-upgrade
 sudo apt full-upgrade
