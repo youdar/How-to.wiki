@@ -3,7 +3,12 @@ While you should refer to the Prefect documentation, this page provides some sol
 cases where things to not work as expected.  
 
 Setup a Prefect.io on services like AWS, with Linux CentOs 7   
-Need python version >= 3.6 (2021-06-17)  
+Need python version >= 3.6 (2021-06-17)  (in some cases I needed python version >= 3.7)
+
+### Cleaning log data when running Prefect server locally  
+On the machine that run the Prefect server, check what is the name of the Docker postgres container name: `docker ps`  
+add to `crontab` the following:   
+`docker exec -it temp_data_processing_postgres_1  sh -c "psql -U username -d mydatabase -c 'SELECT * FROM log limit 10;' "`   
 
 ### Installing Prefect 
 Using instruction from:    
