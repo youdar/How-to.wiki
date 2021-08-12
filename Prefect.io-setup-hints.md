@@ -12,6 +12,17 @@ add to `crontab` the following:
 
 for more info on this: https://github.com/PrefectHQ/prefect/blob/master/src/prefect/config.toml
 
+### Other issues that sometimes come up   
+#### Running jobs in parallel
+```python  
+from prefect.executors import LocalDaskExecutor
+
+# Some code
+
+with Flow("parallel tasks", schedule=schedule, executor=LocalDaskExecutor()) 
+```    
+
+
 ### Installing Prefect 
 Using instruction from:    
 * https://docs.prefect.io/core/getting_started/installation.html
