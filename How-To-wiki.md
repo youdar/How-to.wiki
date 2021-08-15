@@ -16,6 +16,14 @@ That is it...
 1. open the file explorer and go to `%USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
 2. paste a shortcut of the program you want to run at start-up to that folder
 
+## Clean git pull
+```bash   
+git checkout <branch>
+git reset --hard
+git clean -dfx
+git pull
+```   
+
 ## Create aliases in windows
 
 1. create a file  %userprofile%\aliases.cmd
