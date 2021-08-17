@@ -175,7 +175,7 @@ If you have root permissions use `supervisord` to set persistent agent on you ma
 If you do not, use   
 ```   
 nohup prefect agent local start --label <computer label> > ~/tmp/prefect_agent.log &   
-nohup prefect agent local start --key "API_KEY"
+# nohup prefect agent local start --key "API_KEY" # setup config.toml isntead
 ```
 
 To ensure that the agent runs after restart, run `crontab -e` and add:   
@@ -186,4 +186,8 @@ To ensure that the agent runs after restart, run `crontab -e` and add:
 # @reboot supervisorctl   
 ```  
 
+
+### Registering flow 
+* It is  a good practice to use labels in the `flow.register` function   
+* to run code that is not packaged, use `flow.run_config = LocalRun(working_dir=working_dir)`   
 
