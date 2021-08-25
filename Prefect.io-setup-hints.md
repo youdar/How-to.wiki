@@ -11,7 +11,6 @@ add to `crontab` the following:
 `0 8 * * * docker exec -it temp_data_processing_postgres_1  sh -c "psql PGPASSWORD=test-passwordand -U prefect -d prefect_server -c \"DELETE FROM log WHERE timestamp < NOW() - INTERVAL '14 days';\" "`     
 
 for more info on this: https://github.com/PrefectHQ/prefect/blob/master/src/prefect/config.toml   
-
 Other issues related to [tenants and authentication docs](https://docs.prefect.io/api/latest/cli/auth.html)
 
 
