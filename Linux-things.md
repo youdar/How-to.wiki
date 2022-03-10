@@ -38,7 +38,8 @@ Delete files with a particular extension
  * `find . -name "*xyz" -type f -delete`
 
 * Delete files older than <num of days> days
- * `find /home/hadooptalend/tmp/ml_data_collection -type f -mtime +<num of days>`
+ * `find <directory path> -type f -mtime +<num of days>`
+ * `find <directory path> -name "*.<file type>" -type f -mtime +<num of days> -delete 
 
 * Other useful commands
  * `tcpdump`   
