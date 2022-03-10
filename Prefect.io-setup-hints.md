@@ -202,7 +202,7 @@ mkdir results
 chmod -R 776 ~/.prefect/results/
 ```
 
-Add to `~/.prefect` the files:  
+Add to `~/.prefect` the files with the proper content:  
 * auth.toml 
 * backend.toml 
 * config.toml 
