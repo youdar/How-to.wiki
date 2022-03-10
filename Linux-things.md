@@ -37,6 +37,9 @@ Delete files with a particular extension
 * Then to delete 
  * `find . -name "*xyz" -type f -delete`
 
+* Delete files older than <num of days> days
+ * `find /home/hadooptalend/tmp/ml_data_collection -type f -mtime +<num of days>`
+
 * Other useful commands
  * `tcpdump`   
    Example: to check connection to a machine, login as root and do   
