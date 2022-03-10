@@ -193,3 +193,18 @@ To ensure that the agent runs after restart, run `crontab -e` and add:
 * It is  a good practice to use labels in the `flow.register` function   
 * to run code that is not packaged, use `flow.run_config = LocalRun(working_dir=working_dir)`   
 
+### Setting users 
+Log into the server you want to use prefect on andin <user home path> create `.prefect` directory 
+```
+mkdir ~/.prefect
+cd ~/.prefect
+mkdir results
+chmod -R 776 ~/.prefect/results/
+```
+
+Add to `~/.prefect` the files:  
+* auth.toml 
+* backend.toml 
+* config.toml 
+
+The code folder, where your flows resides, should also have `chmod 755` or `chmod 776` permissions 
