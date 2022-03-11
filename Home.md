@@ -13,3 +13,4 @@ Welcome to the How-to wiki!
 * [Google Cloud Compute engine](https://github.com/youdar/How-to/wiki/Google-Cloud-Compute-engine)  
 * [Prefect.io](https://github.com/youdar/How-to/wiki/Prefect.io-setup-hints)   
 * [Working on AWS general notes](https://github.com/youdar/How-to/wiki/General-AWS-Notes)   
+* [Mac Setup](https://github.com/youdar/How-to/wiki/MAC-Setup).  
