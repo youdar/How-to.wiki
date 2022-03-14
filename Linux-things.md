@@ -62,7 +62,7 @@ Without the xargs zgrep will only look at the names of the files passed, not in 
 ### Enable automatic keytab renew
 Create file: `/usr/local/bin/kt_renewer.sh` 
 <details>  
-   <summary>  
+   <summary>/usr/local/bin/kt_renewer.sh</summary> 
 
 ``` 
 #!/bin/bash
@@ -110,7 +110,6 @@ done
 exit $result
 ``` 
 
-   </summary> 
 </details> 
 
 
