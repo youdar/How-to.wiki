@@ -112,6 +112,34 @@ exit $result
 
 </details> 
 
+Add `crontab` entry:
+<details> 
+<summary>crontab entry code</summary> 
+``` 
+@reboot (while true; do sleep 2; 
+ping -c 1 -q `/usr/sbin/ip route show default 0.0.0.0/0 | awk '/default/ {print $3}'` > /dev/null 2>&1 && break; done); 
+sleep $(($RANDOM \% 240)) && bash /usr/local/bin/kt_renewer.sh $USER@$DOMAIN.COM ~/$USER.keytab
+``` 
+
+</details> 
+
+Setting the `keytab` file:
+<details> 
+<summary>keytab setup stages</summary>  
+``` 
+kinit <user-name>@$DOMAIN.COM
+<Enter password>
+rm  ~/<user-name>.keytab
+ktutil
+ktutil: addent -password -p <user-name>@$DOMAIN.COM -k 1 -e RC4-HMAC
+<Enter password>
+ktutil: wkt /home/<user-name>/<user-name>.keytab
+ktutil: q
+chmod 700 ~/<user-name>.keytab
+kinit -kt ~/<user-name>.keytab <user-name>@$DOMAIN.COM
+klist
+``` 
+</details> 
 
 
 ### Find what processes are swapping, to identify issues with swap memory
