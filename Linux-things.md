@@ -59,6 +59,59 @@ Delete files with a particular extension
 
 Without the xargs zgrep will only look at the names of the files passed, not in them   
 
+### Enable automatic keytab renew
+Create file: `/usr/local/bin/kt_renewer.sh` 
+<details>  
+  <summary> 
+```
+#!/bin/bash
+# Get kerberos ticket for target principal using target keytab
+
+[ $# -eq 2 ] || { echo "Usage: $0 <PRINCIPAL> <KEYTAB>"; }
+
+# Send stdout/stderr script output into system logger
+exec 1> >(logger -s -t $(basename $0)) 2>&1
+
+
+PRINCIPAL="$1"
+KEYTAB="$2"
+DOMAIN=`echo $PRINCIPAL | awk -F@ '{print $2}'`
+
+function check_kerberos_ticket {
+  klist_entry=`klist | grep "krbtgt/$DOMAIN@$DOMAIN"`
+  if [ $? -ne 0 ]; then
+    retval=1
+  else
+    # check that the ticket was obtained less than 2 minutes ago
+    ticket_start_time=`echo "$klist_entry" | awk '{print $1 " " $2}'`
+    ticket_ts=`date -d "$ticket_start_time" +%s`
+    current_ts=`date +%s`
+    ts_diff=$((current_ts - ticket_ts))
+    [ $ts_diff -le 180 ] && retval=0 || retval=1
+  fi
+
+  echo $retval
+}
+
+attempt=0
+while true; do
+  attempt=$((attempt+1))
+
+  /usr/bin/kinit -kt "$2" "$1"
+
+  result=`check_kerberos_ticket`
+  [ "$result" -eq 0 ] && break
+
+  [ "$attempt" -ge 6 ] && break
+  sleep 300
+done
+
+exit $result
+``` 
+</summary> 
+
+
+
 ### Find what processes are swapping, to identify issues with swap memory
 `for file in /proc/*/status ; do awk '/VmSwap|Name/{printf $2 " " $3}END{ print ""}' $file; done | sort -k 2 -n -r `   
 
