@@ -126,7 +126,7 @@ sleep $(($RANDOM \% 240)) && bash /usr/local/bin/kt_renewer.sh $USER@$DOMAIN.COM
 Setting the `keytab` file:
 <details>  
 <summary>keytab setup stages</summary>  
-``` 
+```bash  
 kinit <user-name>@$DOMAIN.COM    
 
 <Enter password>     
