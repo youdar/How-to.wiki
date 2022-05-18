@@ -208,3 +208,28 @@ Add to `~/.prefect` the files with the proper content:
 * config.toml 
 
 The code folder, where your flows resides, should also have `chmod 755` or `chmod 776` permissions 
+
+## Multiple users
+When several teams are working on the same machine, and each team have different user group permissions, we  
+might need to have different users run their own instance.   
+
+On a single server: 
+User 1 - Start agent 
+```
+prefect agent local start -l team_1
+``` 
+User 2 - Start agent  
+```
+prefect agent local start -l team_2
+```  
+
+Then to register the flow  
+User - 1  
+```
+flow.register(project_name="some project", labels=['team_1'])
+```  
+User - 2
+```
+flow.register(project_name="some other project", labels=['team_2'])
+```  
+This is true for both on-prem and cloud situation 
