@@ -81,3 +81,6 @@ export PATH=/opt/cloudera/parcels/Anaconda/bin:$PATH
 ## Change the docstring style 
 Settings -> Tools -> Python integrated tools   
 change the `Docstring format` to Google .  
+
+## Jupyter SSH tunneling
+[setting-up-ssh-tunnelling-for-your-jupyter-and-pycharm](https://medium.com/@avan.sp/setting-up-ssh-tunnelling-for-your-jupyter-and-pycharm-2f607909f074)   
