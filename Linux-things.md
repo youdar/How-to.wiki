@@ -120,13 +120,11 @@ ping -c 1 -q `/usr/sbin/ip route show default 0.0.0.0/0 | awk '/default/ {print 
 sleep $(($RANDOM \% 240)) && bash /usr/local/bin/kt_renewer.sh $USER@$DOMAIN.COM ~/$USER.keytab   
  
 ```     
-
 </details>   
 
 Setting the `keytab` file:
 <details>  
-
-<summary>keytab setup stages</summary>  
+   <summary>keytab setup stages</summary>  
 ```bash  
 kinit \<user-name\>@$DOMAIN.COM    
 
