@@ -108,13 +108,12 @@ while true; do
 done
 
 exit $result
-``` 
-
+```   
 </details> 
 
 Add `crontab` entry:   
 <details>   
-<summary>crontab entry code</summary>    
+   <summary>crontab entry code</summary>    
 ```bash    
 @reboot (while true; do sleep 2;   
 ping -c 1 -q `/usr/sbin/ip route show default 0.0.0.0/0 | awk '/default/ {print $3}'` > /dev/null 2>&1 && break; done);  
