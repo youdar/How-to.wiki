@@ -112,16 +112,16 @@ exit $result
 
 </details> 
 
-Add `crontab` entry:
-<details> 
-<summary>crontab entry code</summary> 
-``` 
-@reboot (while true; do sleep 2; 
-ping -c 1 -q `/usr/sbin/ip route show default 0.0.0.0/0 | awk '/default/ {print $3}'` > /dev/null 2>&1 && break; done); 
-sleep $(($RANDOM \% 240)) && bash /usr/local/bin/kt_renewer.sh $USER@$DOMAIN.COM ~/$USER.keytab
-``` 
+Add `crontab` entry:   
+<details>   
+<summary>crontab entry code</summary>    
+```    
+@reboot (while true; do sleep 2;   
+ping -c 1 -q `/usr/sbin/ip route show default 0.0.0.0/0 | awk '/default/ {print $3}'` > /dev/null 2>&1 && break; done);  
+sleep $(($RANDOM \% 240)) && bash /usr/local/bin/kt_renewer.sh $USER@$DOMAIN.COM ~/$USER.keytab   
+```     
 
-</details> 
+</details>   
 
 Setting the `keytab` file:
 <details>  
