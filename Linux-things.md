@@ -64,7 +64,7 @@ Create file: `/usr/local/bin/kt_renewer.sh`
 <details>  
    <summary>kt_renewer.sh code</summary> 
 
-``` 
+```bash   
 #!/bin/bash
 # Get kerberos ticket for target principal using target keytab
 
@@ -126,6 +126,7 @@ sleep $(($RANDOM \% 240)) && bash /usr/local/bin/kt_renewer.sh $USER@$DOMAIN.COM
 
 Setting the `keytab` file:
 <details>  
+
 <summary>keytab setup stages</summary>  
 ```bash  
 kinit \<user-name\>@$DOMAIN.COM    
@@ -151,6 +152,7 @@ kinit -kt ~/\<user-name\>.keytab \<user-name\>@$DOMAIN.COM
 klist    
 
 ```   
+
 </details>  
 
 
